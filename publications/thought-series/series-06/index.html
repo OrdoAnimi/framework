@@ -99,10 +99,9 @@ footer.site .footer-links a{color:#c9bfa6;font-size:.8rem}
 <aside class="toc" id="toc">
 <div class="toc-head">Series 06</div>
 <div class="toc-subtitle">Before the Decision</div>
-<div class="toc-sub">1 Posts</div>
+<div class="toc-sub">Starts January 2027</div>
 
 <nav id="tocList" aria-label="Table of contents">
-<a class="ch" href="6.1-the-signal-before-the-decision.html" data-id="6.1"><span class="num">6.1</span><span class="t">The Signal Before the Decision</span></a>
 </nav>
 
 </aside>
@@ -113,7 +112,7 @@ footer.site .footer-links a{color:#c9bfa6;font-size:.8rem}
 Thought Series &#x203A; Series 06
 </div>
 <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
-<article class="article md" id="article"><p class="loading">Loading&#x2026;</p></article>
+<article class="article md" id="article"><p class="loading">Series 6 begins in January 2027. Each essay appears here once it is published.</p></article>
 <nav class="pager" id="pager" aria-label="Chapter navigation"></nav>
 <footer class="site" style="margin-top:3rem;border-radius:10px;">
 <strong>OrdoAnimi advises, builds, and decides.</strong>
@@ -126,7 +125,6 @@ Thought Series &#x203A; Series 06
 </div>
 <script>
 const CH = [
-['6.1',"The Signal Before the Decision","6.1-the-signal-before-the-decision.md"]
 ];
 const idx = {};
 CH.forEach((c,i) => idx[c[0]] = i);
@@ -180,7 +178,7 @@ async function load(id) {
   }
   closeToc();
 }
-function go() { load((location.hash || '#' + CH[0][0]).slice(1)); }
+function go() { if (!CH.length) return; load((location.hash || '#' + CH[0][0]).slice(1)); }
 window.addEventListener('hashchange', go);
 
 const toc = document.getElementById('toc');
@@ -191,6 +189,7 @@ document.getElementById('tocToggle').addEventListener('click', openToc);
 backdrop.addEventListener('click', closeToc);
 document.addEventListener('keydown', e => {
   if (e.target.tagName === 'INPUT') return;
+  if (!CH.length) return;
   const id = (location.hash || '#' + CH[0][0]).slice(1);
   const i = idx[id];
   if (i === undefined) return;
