@@ -65,6 +65,17 @@ footer.site .footer-links a{color:#c9bfa6;font-size:.8rem;text-decoration:none}
 .sidebar a.item{display:inline-flex;flex-direction:row;align-items:center;padding:.3rem .65rem;border:1px solid var(--border);border-radius:20px;font-size:.78rem}
 .sidebar a.item span.sub{display:none}
 }
+/* Subscribe */
+.subscribe{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--r);padding:1.75rem 1.6rem;margin-top:2.5rem;box-shadow:var(--shadow-md)}
+.subscribe-label{font-family:'DM Mono',monospace;font-size:.6rem;font-weight:500;letter-spacing:.16em;color:var(--text-3)}
+.subscribe-title{font-family:'Playfair Display', Georgia, serif;font-size:1.2rem;font-weight:700;margin:.4rem 0 .5rem}
+.subscribe-desc{font-size:.83rem;color:var(--text-2);line-height:1.65;max-width:52ch}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem}
+.subscribe-form input[type=email]{flex:1 1 15rem;min-width:0;padding:.6rem .75rem;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:.85rem}
+.subscribe-form input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.subscribe-form button{padding:.6rem 1.2rem;border:0;border-radius:6px;background:var(--ink);color:var(--surface);font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:500;cursor:pointer}
+.subscribe-form button:hover{background:var(--accent)}
+.subscribe-fine{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.05em;color:var(--text-3);margin-top:.75rem}
 </style>
 <link rel="alternate" type="application/rss+xml" title="OrdoAnimi - Field Notes" href="/field-notes.xml"/>
 <link rel="alternate" type="application/rss+xml" title="OrdoAnimi - Signal" href="/signal.xml"/>
@@ -191,6 +202,18 @@ footer.site .footer-links a{color:#c9bfa6;font-size:.8rem;text-decoration:none}
     </a>
 
   </div>
+  <section class="subscribe" aria-labelledby="subscribe-heading">
+    <span class="subscribe-label">Subscribe</span>
+    <p class="subscribe-title" id="subscribe-heading">New writing, when it is published</p>
+    <p class="subscribe-desc">Signal, Field Notes and the Thought Series essays as they go out &#x2014; and first word when the books publish. Nothing else, and one click to leave.</p>
+    <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/BUTTONDOWN_USERNAME" method="post" target="_blank">
+      <label class="sr-only" for="bd-email" hidden>Email address</label>
+      <input id="bd-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required/>
+      <input type="hidden" name="embed" value="1"/>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="subscribe-fine">Or subscribe by RSS &#x2014; <a href="/field-notes.xml">Field Notes</a>, <a href="/signal.xml">Signal</a>, <a href="/thought-series.xml">Thought Series</a>.</p>
+  </section>
 </main>
 </div>
 
