@@ -90,7 +90,7 @@ header.lib-hero::after{
   padding:clamp(3.4rem,7vw,6rem) var(--gutter) clamp(2.6rem,5vw,4rem);
 }
 .lib-hero .eyebrow{
-  display:inline-block;font-family:var(--m);font-size:.71rem;letter-spacing:.17em;
+  display:inline-block;font-family:var(--m);font-size:.75rem;letter-spacing:.17em;
   text-transform:uppercase;color:var(--gold-light);margin-bottom:1.9rem;
 }
 .lib-hero h1{
@@ -129,7 +129,7 @@ main.lib .card{
 }
 main.lib .card:hover{background:var(--card);text-decoration:none}
 main.lib .card small{
-  font-family:var(--m);font-size:.67rem;letter-spacing:.13em;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.13em;
   text-transform:uppercase;color:var(--gold-deep);margin-bottom:.35rem;
 }
 main.lib .card h3{font-size:1.14rem;letter-spacing:-.02em;margin:0}
@@ -143,11 +143,11 @@ main.lib .card p{font-size:.92rem;color:var(--muted);line-height:1.55;margin:.15
 .ef-mark{font-family:var(--f);font-size:1rem;font-weight:600;color:var(--card);letter-spacing:-.01em}
 .ef-brand p{margin:.5rem 0 0;color:rgba(250,247,239,.5);font-size:.84rem;max-width:34ch}
 .ef-links{display:flex;gap:1.3rem;flex-wrap:wrap}
-.ef-links a{font-family:var(--m);font-size:.69rem;letter-spacing:.05em;color:rgba(250,247,239,.62)}
+.ef-links a{font-family:var(--m);font-size:.75rem;letter-spacing:.05em;color:rgba(250,247,239,.62)}
 .ef-links a:hover{color:var(--card);text-decoration:none}
 .ef-copy{
   margin:0;padding-top:1.1rem;border-top:1px solid rgba(250,247,239,.1);
-  font-family:var(--m);font-size:.68rem;letter-spacing:.045em;color:rgba(250,247,239,.36);
+  font-family:var(--m);font-size:.75rem;letter-spacing:.045em;color:rgba(250,247,239,.62);
 }
 
 /* ==========================================================================
@@ -165,7 +165,7 @@ main.lib .card p{font-size:.92rem;color:var(--muted);line-height:1.55;margin:.15
 }
 .sidebar-section{margin-bottom:1.7rem}
 .sidebar-label{
-  display:block;font-family:var(--m);font-size:.62rem;letter-spacing:.14em;
+  display:block;font-family:var(--m);font-size:.75rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--muted);margin-bottom:.55rem;
 }
 .sidebar a.item{
@@ -175,9 +175,9 @@ main.lib .card p{font-size:.92rem;color:var(--muted);line-height:1.55;margin:.15
 }
 .sidebar a.item:hover{background:rgba(250,247,239,.75);color:var(--ink);text-decoration:none}
 .sidebar a.item.active{background:var(--card);border-left-color:var(--gold);color:var(--ink)}
-.sidebar a.item span.sub{font-family:var(--m);font-size:.62rem;letter-spacing:.05em;color:var(--muted)}
+.sidebar a.item span.sub{font-family:var(--m);font-size:.75rem;letter-spacing:.05em;color:var(--muted)}
 .pub-card-new{
-  display:inline-block;font-family:var(--m);font-size:.55rem;letter-spacing:.1em;
+  display:inline-block;font-family:var(--m);font-size:.62rem;letter-spacing:.1em;
   text-transform:uppercase;background:var(--gold);color:var(--ink);
   border-radius:2px;padding:.12em .5em;margin-left:.45rem;vertical-align:middle;
 }
@@ -185,7 +185,7 @@ main.lib .card p{font-size:.92rem;color:var(--muted);line-height:1.55;margin:.15
 main .pub-header, .main .pub-header{padding:0 0 1.6rem;border-bottom:1px solid var(--border-strong)}
 .layout > .main{padding:clamp(2rem,4vw,3rem) clamp(1.4rem,4vw,3rem) 4rem}
 .pub-eyebrow{
-  font-family:var(--m);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
   color:var(--gold-deep);display:block;
 }
 .pub-title{
@@ -194,7 +194,7 @@ main .pub-header, .main .pub-header{padding:0 0 1.6rem;border-bottom:1px solid v
 }
 .pub-desc{font-size:1rem;color:var(--muted);max-width:58ch;line-height:1.6}
 .section-head{
-  font-family:var(--m);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
   color:var(--gold-deep);margin:2.6rem 0 1rem;padding-bottom:.55rem;
   border-bottom:1px solid var(--border-strong);
 }
@@ -211,7 +211,7 @@ main .pub-header, .main .pub-header{padding:0 0 1.6rem;border-bottom:1px solid v
 .pub-card:hover{background:var(--card);text-decoration:none}
 .pub-card.book{box-shadow:inset 3px 0 0 var(--gold)}
 .pub-card-label{
-  font-family:var(--m);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;
+  font-family:var(--m);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;
   color:var(--gold-deep);
 }
 .pub-card-title{
@@ -221,21 +221,21 @@ main .pub-header, .main .pub-header{padding:0 0 1.6rem;border-bottom:1px solid v
 .pub-card.book .pub-card-title{font-family:var(--f-book);font-size:1.26rem;letter-spacing:0}
 .pub-card-desc{font-size:.9rem;color:var(--muted);line-height:1.6;flex:1;max-width:44ch}
 .pub-card-count{
-  font-family:var(--m);font-size:.66rem;letter-spacing:.05em;color:var(--muted);
+  font-family:var(--m);font-size:.75rem;letter-spacing:.05em;color:var(--muted);
   margin-top:.6rem;padding-top:.6rem;border-top:1px solid var(--border);
 }
 
 footer.site.foot{
   background:var(--ink);border-top:1px solid rgba(250,247,239,.14);
-  padding:1.9rem var(--gutter);color:rgba(250,247,239,.42);
-  font-family:var(--m);font-size:.68rem;letter-spacing:.04em;
+  padding:1.9rem var(--gutter);color:rgba(250,247,239,.62);
+  font-family:var(--m);font-size:.75rem;letter-spacing:.04em;
 }
 footer.site.foot .foot-in{
   max-width:1360px;margin:0 auto;display:flex;justify-content:space-between;
   gap:1rem;flex-wrap:wrap;align-items:baseline;
 }
 footer.site.foot .footer-links{display:flex;gap:1.3rem;flex-wrap:wrap}
-footer.site.foot .footer-links a{color:rgba(250,247,239,.62);font-size:.68rem}
+footer.site.foot .footer-links a{color:rgba(250,247,239,.62);font-size:.75rem}
 footer.site.foot .footer-links a:hover{color:var(--card);text-decoration:none}
 
 /* ── RESPONSIVE ── */
