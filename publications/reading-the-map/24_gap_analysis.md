@@ -1,4 +1,4 @@
-# Chapter 24: Gap Analysis
+# Chapter 24 — Gap Analysis
 
 *Part 3 · The Core Concepts*
 
@@ -14,9 +14,9 @@ This chapter explains how gap analysis is conducted, how to read one critically,
 
 ## What a Gap Actually Is
 
-A gap is not simply "something we do not have yet." A gap is a specific, named difference between the baseline and the target that requires work to close. The discipline is in the naming, because a vague gap cannot be planned, costed, or assigned.
+A gap is not simply “something we do not have yet.” A gap is a specific, named difference between the baseline and the target that requires work to close. The discipline is in the naming, because a vague gap cannot be planned, costed, or assigned.
 
-"Our data architecture needs improvement" is not a gap. It is a feeling. "Patient identity has no authoritative master system; three systems hold conflicting patient records and there is no agreed rule for which wins" is a gap. It is specific enough to be assigned, scoped, and sequenced.
+“Our data architecture needs improvement” is not a gap. It is a feeling. “Patient identity has no authoritative master system; three systems hold conflicting patient records and there is no agreed rule for which wins” is a gap. It is specific enough to be assigned, scoped, and sequenced.
 
 Good gaps are stated as the distance between two concrete things. *We have X. The target requires Y. The gap is the work to get from X to Y.* This framing forces precision and makes the gap actionable. It also makes the gap arguable — and that is a feature, because gaps that cannot be argued about cannot be prioritised.
 
@@ -54,9 +54,9 @@ This is why the most important gaps are rarely the most obvious. The obvious gap
 
 ---
 
-## Meridian's Gap Analysis
+## Meridian’s Gap Analysis
 
-*Meridian's EA conducts the gap analysis across all six domains, and the result reorders the leadership team's intuitions about what matters.*
+*Meridian’s EA conducts the gap analysis across all six domains, and the result reorders the leadership team’s intuitions about what matters.*
 
 *The obvious gaps are the ones everyone already knew. The dual EPR is a glaring application gap. The aging infrastructure is a glaring technology gap. The complaints about reporting are a visible data gap. These are real, and they are what the executive team would have listed if asked.*
 
@@ -68,7 +68,7 @@ This is why the most important gaps are rarely the most obvious. The obvious gap
 
 *The third is a technology gap that is also an enabler: there is no cloud platform. This is not a business outcome anyone cares about directly. But the VMware exit, the EPR consolidation, and the integration modernisation all depend on a landing platform that does not yet exist. It is low-glamour and high-dependency — the kind of gap that gets deprioritised in favour of visible problems and then blocks everything.*
 
-*The EA's prioritised gap list therefore leads with governance, identity, and platform — three gaps that no stakeholder had named as priorities, because all three are enablers rather than outcomes. The visible problems everyone cared about sit behind them in the sequence, not because they matter less but because they cannot be solved until the enablers are in place.*
+*The EA’s prioritised gap list therefore leads with governance, identity, and platform — three gaps that no stakeholder had named as priorities, because all three are enablers rather than outcomes. The visible problems everyone cared about sit behind them in the sequence, not because they matter less but because they cannot be solved until the enablers are in place.*
 
 ---
 
@@ -88,11 +88,11 @@ Ask which gaps are *not* projects. An analysis in which every gap requires a pro
 
 ## Translator Panel
 
-> **TOGAF says:** "Gap analysis is a technique used to validate an architecture by identifying the differences between the Baseline and Target Architectures, including gaps that should be addressed and gaps that were unintentionally introduced."
+> **TOGAF says:** “Gap analysis is a technique used to validate an architecture by identifying the differences between the Baseline and Target Architectures, including gaps that should be addressed and gaps that were unintentionally introduced.”
 >
-> **What that means:** List the differences between what you have and what you want, in a disciplined way, so the roadmap has something concrete to act on. The reference to "unintentionally introduced" gaps is a useful warning: a target architecture can accidentally drop a capability the current state quietly relied on. Gap analysis catches that.
+> **What that means:** List the differences between what you have and what you want, in a disciplined way, so the roadmap has something concrete to act on. The reference to “unintentionally introduced” gaps is a useful warning: a target architecture can accidentally drop a capability the current state quietly relied on. Gap analysis catches that.
 
-> **Delivery teams say:** "We know what the gaps are, we don't need a formal analysis."
+> **Delivery teams say:** “We know what the gaps are, we don’t need a formal analysis.”
 >
 > **What that means:** They usually know the visible gaps — the ones that cause daily pain. The formal analysis exists to surface the dependency gaps and the governance gaps that are not visible from inside the daily work, and to order them so the roadmap does not stall on a missing enabler.
 
@@ -109,5 +109,5 @@ Gap analysis is the bridge between description and action: a disciplined account
 ## Further Reading
 
 - **The Open Group — TOGAF Standard: Phase E and the Gap Analysis technique** (opengroup.org): The formal description of the technique and its place in the ADM. The gap matrix format described there is the one most likely to appear in practice.
-- **Donella Meadows — Thinking in Systems** (Chelsea Green, 2008): Meadows's account of leverage points — where a small intervention produces large change — is the conceptual foundation for distinguishing high-dependency enabling gaps from high-visibility outcome gaps.
+- **Donella Meadows — Thinking in Systems** (Chelsea Green, 2008): Meadows’s account of leverage points — where a small intervention produces large change — is the conceptual foundation for distinguishing high-dependency enabling gaps from high-visibility outcome gaps.
 - **Gartner — IT Score for Enterprise Architecture**: A maturity instrument that, used as a gap-analysis lens, helps surface the governance and capability gaps that domain-by-domain technical analysis tends to miss.

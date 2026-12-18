@@ -1,4 +1,4 @@
-# Chapter 38: The Control Paradox
+# Chapter 38 — The Control Paradox
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

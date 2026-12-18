@@ -1,4 +1,4 @@
-# Chapter 30: The Operational Truth Model
+# Chapter 30 — The Operational Truth Model
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

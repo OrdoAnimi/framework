@@ -1,4 +1,4 @@
-# SABSA — Security Architecture
+# Chapter 10 — SABSA: Security Architecture
 
 *Part 2 · The Frameworks Explained*
 
@@ -42,13 +42,13 @@ SABSA also requires security architecture expertise to apply well. An enterprise
 
 ## Translator Panel
 
-> **Security architects say:** "We trace this control back to a business risk."
+> **Security architects say:** “We trace this control back to a business risk.”
 >
 > **What that means:** The core SABSA move — every control justified by a risk it manages and a business requirement, not by a checklist. The traceability is the value, even if you never populate the full matrix.
 
-> **People say:** "Isn't that just the security team's job?"
+> **People say:** “Isn’t that just the security team’s job?”
 >
-> **What that means:** SABSA's point is that security is an architecture domain, not a bolt-on. An enterprise architect without deep security expertise can still ask the SABSA question — what business risk does this control manage? — and that question alone improves most decisions.
+> **What that means:** SABSA’s point is that security is an architecture domain, not a bolt-on. An enterprise architect without deep security expertise can still ask the SABSA question — what business risk does this control manage? — and that question alone improves most decisions.
 
 ---
 
@@ -64,4 +64,4 @@ SABSA is the domain framework for security architecture, and its defining contri
 
 - **The SABSA Institute** (sabsa.org): The framework, the layered matrix, and the certification pathway from its source.
 - **John Sherwood, Andrew Clark & David Lynas — Enterprise Security Architecture: A Business-Driven Approach**: The foundational SABSA text, and the clearest statement of the risk-to-control traceability idea.
-- **(ISC)² — CISSP**: The broad security credential to set alongside SABSA's architecture-specific one, for understanding the wider security certification landscape.
+- **(ISC)² — CISSP**: The broad security credential to set alongside SABSA’s architecture-specific one, for understanding the wider security certification landscape.

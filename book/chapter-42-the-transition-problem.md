@@ -1,4 +1,4 @@
-# Chapter 42: The Transition Problem
+# Chapter 42 — The Transition Problem
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

@@ -1,4 +1,4 @@
-# Chapter 14: Collaboration Without Convergence
+# Chapter 14 — Collaboration Without Convergence
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

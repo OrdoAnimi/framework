@@ -1,4 +1,4 @@
-# Chapter 23: Designing the Decision Surface
+# Chapter 23 — Designing the Decision Surface
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

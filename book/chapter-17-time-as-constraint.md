@@ -1,4 +1,4 @@
-# Chapter 17: Time as Constraint
+# Chapter 17 — Time as Constraint
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

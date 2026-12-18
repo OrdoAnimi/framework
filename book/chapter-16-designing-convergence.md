@@ -1,4 +1,4 @@
-# Chapter 16: Designing Convergence
+# Chapter 16 — Designing Convergence
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

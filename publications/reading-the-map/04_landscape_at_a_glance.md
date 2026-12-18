@@ -1,4 +1,4 @@
-# Chapter 4: The Landscape at a Glance
+# Chapter 4 — The Landscape at a Glance
 
 ## Opening
 
@@ -22,7 +22,7 @@ The frameworks in Part 2 divide into four types. Knowing which type you are deal
 
 **Domain-specific frameworks** apply architecture thinking to a particular domain — security, business, government, defence. SABSA for security architecture. BIZBOK for business architecture. FEAF and DODAF for government and defence contexts. SAP EA for SAP technology landscapes. Each addresses a domain that general frameworks cover only partially.
 
-*Meridian's new enterprise architect spends her first week cataloguing what frameworks the organisation nominally uses. TOGAF is referenced in the EA strategy document from 2021. Nobody is sure which version. ArchiMate is mentioned in a job description posted eighteen months ago for a role that was never filled. SABSA appears in a security policy document as something the organisation "intends to align with." The actual practice bears little resemblance to any of them. That is not unusual. Knowing the frameworks and applying them are different things, and most organisations are somewhere on the journey between the two.*
+*Meridian’s new enterprise architect spends her first week cataloguing what frameworks the organisation nominally uses. TOGAF is referenced in the EA strategy document from 2021. Nobody is sure which version. ArchiMate is mentioned in a job description posted eighteen months ago for a role that was never filled. SABSA appears in a security policy document as something the organisation “intends to align with.” The actual practice bears little resemblance to any of them. That is not unusual. Knowing the frameworks and applying them are different things, and most organisations are somewhere on the journey between the two.*
 
 ---
 
@@ -51,7 +51,7 @@ The variety is not an accident or a failure of the profession to consolidate. It
 
 **Different problems require different tools.** A framework designed to govern the procurement and interoperability of US defence systems does not look like a framework designed to help a retail bank map its business capabilities. The contexts are different. The stakeholders are different. The failure modes are different. Specialist frameworks exist because generic frameworks cannot serve every context equally well.
 
-**The profession grew in layers.** Zachman came first, in 1987, with the classification insight. TOGAF came next, in 1995, with the process. ArchiMate came later, in the 2000s, with the notation. SABSA, BIZBOK, and the domain-specific frameworks developed as practitioners in specific fields found that generic frameworks did not fully address their domain's concerns. Each addition was a response to a real gap, not an academic exercise.
+**The profession grew in layers.** Zachman came first, in 1987, with the classification insight. TOGAF came next, in 1995, with the process. ArchiMate came later, in the 2000s, with the notation. SABSA, BIZBOK, and the domain-specific frameworks developed as practitioners in specific fields found that generic frameworks did not fully address their domain’s concerns. Each addition was a response to a real gap, not an academic exercise.
 
 **No single framework is complete.** This is the most important point. TOGAF tells you how to develop architecture but does not tell you how to draw it. ArchiMate tells you how to draw architecture but does not tell you how to develop it. SABSA tells you how to design security architecture but relies on TOGAF or another methodology for the broader development process. The frameworks are not competing attempts to solve the same problem. They are complementary instruments that cover different aspects of a problem too large for any single framework to address fully.
 
@@ -65,7 +65,7 @@ The relationships between the frameworks matter as much as the frameworks themse
 
 **TOGAF and ArchiMate are designed to work together.** Both are published by The Open Group. TOGAF provides the development process. ArchiMate provides the notation for the outputs that process produces. In practice they are almost always used in combination. An architect running a TOGAF ADM programme produces ArchiMate views at each phase. The frameworks are not alternatives — they are complementary halves of the same practice.
 
-**TOGAF and COBIT address adjacent concerns.** TOGAF governs how architecture is developed. COBIT governs how IT delivers value and manages risk. In regulated environments — financial services, healthcare, government — both are typically in use simultaneously, with COBIT providing the governance structure that TOGAF's Phase G relies on.
+**TOGAF and COBIT address adjacent concerns.** TOGAF governs how architecture is developed. COBIT governs how IT delivers value and manages risk. In regulated environments — financial services, healthcare, government — both are typically in use simultaneously, with COBIT providing the governance structure that TOGAF’s Phase G relies on.
 
 **SABSA and TOGAF are explicitly designed to integrate.** SABSA contributes the security architecture layer to each ADM phase. An organisation using TOGAF for its EA programme and SABSA for security architecture is not running two separate processes — it is running one process with a security architecture dimension embedded at each phase.
 
@@ -87,7 +87,7 @@ What you do need to carry from this chapter into every chapter in Part 2 is the 
 
 ## Translator Panel
 
-> **The profession says:** "Enterprise architecture frameworks provide structured approaches for developing, governing, and communicating enterprise architectures across business, data, application, and technology domains."
+> **The profession says:** “Enterprise architecture frameworks provide structured approaches for developing, governing, and communicating enterprise architectures across business, data, application, and technology domains.”
 >
 > **What that means:** Different teams and organisations have packaged their accumulated knowledge about how to do architecture work into frameworks — structured sets of concepts, methods, and vocabulary. Some of those packages cover the whole development process. Some cover a specific domain. Some just define how to draw things. Knowing which type of package you are holding tells you whether it will do what you are hoping for.
 
@@ -104,6 +104,6 @@ The landscape of frameworks is not a menu — you do not pick one and ignore the
 ## Further Reading
 
 - **The Open Group Architecture Framework — TOGAF Standard, 10th Edition** (opengroup.org): The most complete single source for understanding how TOGAF positions itself relative to other frameworks. The introduction section explicitly addresses how TOGAF relates to Zachman, ArchiMate, and COBIT.
-- **Zachman International** (zachman.com): John Zachman's own site includes the framework specification and a substantial library of explanatory material, including his original 1987 IBM Systems Journal paper.
-- **The Business Architecture Guild** (bizbok.org): The BIZBOK guide is available to members. The guild's public resources include a useful overview of how business architecture relates to enterprise architecture more broadly.
+- **Zachman International** (zachman.com): John Zachman’s own site includes the framework specification and a substantial library of explanatory material, including his original 1987 IBM Systems Journal paper.
+- **The Business Architecture Guild** (bizbok.org): The BIZBOK guide is available to members. The guild’s public resources include a useful overview of how business architecture relates to enterprise architecture more broadly.
 - **AXELOS — ITIL 4 Foundation** (axelos.com): The starting point for understanding ITIL. The Foundation guide is intentionally accessible and covers the service management concepts that any EA working alongside an ITIL-aligned operations team needs to recognise.

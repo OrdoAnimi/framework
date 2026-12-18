@@ -1,4 +1,4 @@
-# Chapter 4: Sacred Cows
+# Chapter 4 — Sacred Cows
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

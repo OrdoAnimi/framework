@@ -1,4 +1,4 @@
-# Chapter 35: The Clarity Stack in Operation
+# Chapter 35 — The Clarity Stack in Operation
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

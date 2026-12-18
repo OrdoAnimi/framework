@@ -38,11 +38,11 @@ Enterprise Architecture addresses the alignment problem by maintaining explicit 
 
 Every shortcut taken in the design of a system, every pragmatic decision made under time pressure, every temporary solution that became permanent — these accumulate. The system that was supposed to be replaced three years ago is now critical infrastructure. The integration that was built as a workaround is now a core data feed. The platform that was chosen because it was familiar is now a constraint on everything the organisation wants to do next.
 
-This accumulation is not anyone's fault. It is the natural consequence of building under pressure without a governing view of the whole. Each individual decision was defensible at the time. The cumulative effect is an estate that costs more to maintain every year and constrains the organisation's ability to change.
+This accumulation is not anyone’s fault. It is the natural consequence of building under pressure without a governing view of the whole. Each individual decision was defensible at the time. The cumulative effect is an estate that costs more to maintain every year and constrains the organisation’s ability to change.
 
-This is the accumulation problem. It is what gives rise to the concept of architecture debt — the structural cost that has been deferred and is now sitting on the organisation's balance sheet, even if nobody has named it as such.
+This is the accumulation problem. It is what gives rise to the concept of architecture debt — the structural cost that has been deferred and is now sitting on the organisation’s balance sheet, even if nobody has named it as such.
 
-Enterprise Architecture addresses the accumulation problem by maintaining visibility of the estate's structural health, identifying where debt is accumulating before it becomes critical, and providing the tools to plan remediation in a sequence that the organisation can execute without stopping its operations.
+Enterprise Architecture addresses the accumulation problem by maintaining visibility of the estate’s structural health, identifying where debt is accumulating before it becomes critical, and providing the tools to plan remediation in a sequence that the organisation can execute without stopping its operations.
 
 ## What good EA looks like in practice
 
@@ -52,7 +52,7 @@ The most reliable signal that EA is working is not the quality of the diagrams. 
 
 If the answer to those questions is mostly yes, enterprise architecture is working — whether or not there is a formal EA function, whether or not the practitioners hold certifications, whether or not the diagrams follow notation standards.
 
-If the answer is mostly no, the organisation has an architecture problem — whether or not it has an EA team, and regardless of the quality of that team's documentation.
+If the answer is mostly no, the organisation has an architecture problem — whether or not it has an EA team, and regardless of the quality of that team’s documentation.
 
 ## What EA is not
 
@@ -60,7 +60,7 @@ It is worth being equally clear about what enterprise architecture is not, becau
 
 Enterprise architecture is not a technology selection function. EA helps organisations think through the structural implications of technology choices. It does not tell organisations which products to buy. Those decisions belong to the people with accountability for the business outcomes the products are meant to support.
 
-Enterprise architecture is not a project governance function. EA provides architectural input to programmes and projects. It maintains the architectural standards they are expected to operate within. It does not run programmes. That is delivery's job.
+Enterprise architecture is not a project governance function. EA provides architectural input to programmes and projects. It maintains the architectural standards they are expected to operate within. It does not run programmes. That is delivery’s job.
 
 Enterprise architecture is not a documentation function. The frameworks produce artefacts — capability maps, application portfolios, architecture roadmaps, decision records. Those artefacts are tools for enabling decisions and maintaining shared understanding. They are not ends in themselves. An EA function that measures its output in documents produced rather than decisions enabled has confused the artefact for the purpose.
 
@@ -70,13 +70,13 @@ Enterprise architecture is not only for architects. This matters more than it mi
 
 ## Translator Panel
 
-> **Executives say:** "What does the architecture team actually deliver?"
+> **Executives say:** “What does the architecture team actually deliver?”
 >
-> **What that means:** A fair question, and the honest answer is not "documents" but "better decisions about integration, alignment, and accumulated complexity." EA earns its place when it can point to a decision it improved, not a diagram it produced.
+> **What that means:** A fair question, and the honest answer is not “documents” but “better decisions about integration, alignment, and accumulated complexity.” EA earns its place when it can point to a decision it improved, not a diagram it produced.
 
-> **Architects say:** "We're here to manage complexity."
+> **Architects say:** “We’re here to manage complexity.”
 >
-> **What that means:** Complexity is not managed by modelling it; it is managed by making the connections, the alignment, and the accumulated debt visible enough to decide about. The three problems in this chapter are what "managing complexity" actually means in practice.
+> **What that means:** Complexity is not managed by modelling it; it is managed by making the connections, the alignment, and the accumulated debt visible enough to decide about. The three problems in this chapter are what “managing complexity” actually means in practice.
 
 ---
 
@@ -91,5 +91,5 @@ Enterprise architecture is justified by a small number of real problems, not by 
 ## Further Reading
 
 - **Jeanne Ross, Peter Weill & David Robertson — Enterprise Architecture as Strategy** (Harvard Business Review Press, 2006): The clearest treatment of the alignment problem and why EA is a strategic capability rather than an IT documentation exercise.
-- **Gregor Hohpe — The Software Architect Elevator** (O'Reilly, 2020): On what architects actually contribute in organisations — decisions and connections, not artefacts.
-- **Martin Fowler — "Who Needs an Architect?"** (martinfowler.com): A short, sharp essay on what the role is genuinely for, and the difference between architecture that helps and architecture that performs.
+- **Gregor Hohpe — The Software Architect Elevator** (O’Reilly, 2020): On what architects actually contribute in organisations — decisions and connections, not artefacts.
+- **Martin Fowler — “Who Needs an Architect?”** (martinfowler.com): A short, sharp essay on what the role is genuinely for, and the difference between architecture that helps and architecture that performs.

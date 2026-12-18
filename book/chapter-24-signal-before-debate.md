@@ -1,4 +1,4 @@
-# Chapter 24: Signal Before Debate
+# Chapter 24 — Signal Before Debate
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

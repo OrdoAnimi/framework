@@ -1,4 +1,4 @@
-# Chapter 28: Architecture Governance in Practice
+# Chapter 28 — Architecture Governance in Practice
 
 *Part 3 · The Core Concepts*
 
@@ -6,7 +6,7 @@
 
 Every chapter so far has, at some point, run into the same wall. The portfolio identifies an application to retire, and it does not get retired. The roadmap sequences the work, and a project jumps the queue. The principles say no new bespoke integrations, and a new bespoke integration appears. Good analysis produces a correct answer, and the answer does not stick.
 
-The mechanism that makes answers stick is **architecture governance**, and its most visible instrument is the **Architecture Review Board** — the ARB. This chapter is about what governance looks like when it works, which is rarer and less ceremonial than the word "board" suggests, and about its most common failure mode, which has a name: Architecture Theatre.
+The mechanism that makes answers stick is **architecture governance**, and its most visible instrument is the **Architecture Review Board** — the ARB. This chapter is about what governance looks like when it works, which is rarer and less ceremonial than the word “board” suggests, and about its most common failure mode, which has a name: Architecture Theatre.
 
 ---
 
@@ -14,7 +14,7 @@ The mechanism that makes answers stick is **architecture governance**, and its m
 
 Architecture governance exists to do one thing: ensure that decisions made at the level of the whole are honoured by the parts. Without it, every project optimises locally — picks the technology that suits its timeline, builds the integration that solves its immediate need, procures the tool that fills its gap — and the sum of locally optimal decisions is the uncoordinated estate that produced the architecture debt in the first place.
 
-Governance is the coordinating function. It is not there to slow projects down, though it is often experienced that way. It is there to ensure that the cost a local decision imposes on the whole is considered before the decision is made — to internalise the externality, in the economist's phrase. The project that wants a quick bespoke integration is not wrong about its own needs. It is simply not the body that bears the estate-wide cost of another point-to-point connection. Governance is where that cost gets represented.
+Governance is the coordinating function. It is not there to slow projects down, though it is often experienced that way. It is there to ensure that the cost a local decision imposes on the whole is considered before the decision is made — to internalise the externality, in the economist’s phrase. The project that wants a quick bespoke integration is not wrong about its own needs. It is simply not the body that bears the estate-wide cost of another point-to-point connection. Governance is where that cost gets represented.
 
 This framing matters because it tells you what good governance produces: not documents, not compliance, but *better decisions made visible and accountable*. A governance process that produces lots of paper and no changed decisions is not governing. It is performing.
 
@@ -42,7 +42,7 @@ The tell is always the same: ask what decision the governance process has *rever
 
 ---
 
-## Meridian's ARB: The First Three Months
+## Meridian’s ARB: The First Three Months
 
 *Meridian has no architecture governance when the EA arrives — which is precisely why every previous rationalisation attempt failed. The case for an ARB is part of the gap analysis, and establishing it is the first wave of the roadmap. Its first three months are instructive because they show governance being tested before it is trusted.*
 
@@ -50,7 +50,7 @@ The tell is always the same: ask what decision the governance process has *rever
 
 *Month two is the first real decisions, and they are deliberately undramatic — approving the cloud platform pattern, endorsing the migration sequencing, ratifying the principle on patient identity. The board is establishing that it decides things and that its decisions are recorded and followed. Credibility is built on small honoured decisions before it is tested on large contested ones.*
 
-*Month three is the first conflict, and it is the moment the ARB either becomes real or becomes theatre. A community-services project, under its own deadline pressure, has shortlisted a departmental system that would require a new point-to-point integration to the clinical portal — a direct violation of the agreed "no new bespoke integrations" principle. The project leader argues, reasonably, that the integration platform does not exist yet (it is Wave 5) and that waiting would miss their deadline. The principle and the project's reality are in genuine conflict.*
+*Month three is the first conflict, and it is the moment the ARB either becomes real or becomes theatre. A community-services project, under its own deadline pressure, has shortlisted a departmental system that would require a new point-to-point integration to the clinical portal — a direct violation of the agreed “no new bespoke integrations” principle. The project leader argues, reasonably, that the integration platform does not exist yet (it is Wave 5) and that waiting would miss their deadline. The principle and the project’s reality are in genuine conflict.*
 
 *The ARB does not simply enforce the principle, which would make it look rigid, nor waive it, which would make it look powerless. It does the thing real governance does: it makes the trade-off explicit and decides with the cost visible. It approves a time-boxed exception — the integration may be built, but it is logged as architecture debt with a mandated remediation date in Wave 5, and the project accepts the remediation cost in its own budget. The principle holds, the project proceeds, and the cost of the exception is owned rather than hidden. The board has demonstrated that it can say a conditional yes that is not the same as a surrender — which is the subtlest and most important thing a governance body learns to do.*
 
@@ -58,11 +58,11 @@ The tell is always the same: ask what decision the governance process has *rever
 
 ## Translator Panel
 
-> **TOGAF says:** "Architecture Governance is the practice by which enterprise architectures and other architectures are managed and controlled at an enterprise-wide level, supported by an Architecture Board with the authority and responsibility to ensure compliance."
+> **TOGAF says:** “Architecture Governance is the practice by which enterprise architectures and other architectures are managed and controlled at an enterprise-wide level, supported by an Architecture Board with the authority and responsibility to ensure compliance.”
 >
-> **What that means:** Someone has to be accountable for whether architecture decisions are honoured, and that someone needs real authority. "Compliance" sounds bureaucratic, but it means something concrete: the principles and roadmap the organisation agreed are actually followed, not quietly abandoned the first time a project finds them inconvenient.
+> **What that means:** Someone has to be accountable for whether architecture decisions are honoured, and that someone needs real authority. “Compliance” sounds bureaucratic, but it means something concrete: the principles and roadmap the organisation agreed are actually followed, not quietly abandoned the first time a project finds them inconvenient.
 
-> **Project teams say:** "Do we really have to take this to the ARB? It'll slow us down."
+> **Project teams say:** “Do we really have to take this to the ARB? It’ll slow us down.”
 >
 > **What that means:** Sometimes the honest answer is no — if the decision is below the threshold, it should never reach the board. When the answer is yes, the slowdown is the point: the review is where the estate-wide cost of a local decision gets considered. A good ARB minimises this friction by setting a high threshold and deciding fast; a bad one earns the complaint by reviewing everything slowly.
 
@@ -70,7 +70,7 @@ The tell is always the same: ask what decision the governance process has *rever
 
 ## The Key Idea
 
-Architecture governance is the mechanism that makes good analysis stick — the coordinating function that ensures decisions made for the whole are honoured by the parts. Its instrument, the Architecture Review Board, works only when three things are real: a clear threshold that says what it reviews and what it delegates, genuine authority so that "no" means no, and honesty about whether it is a design authority or an advisory function. Its characteristic failure is Architecture Theatre — the performance of control without the substance, recognisable by its inability to name a single decision it has prevented or reversed. The mark of a board that is actually governing is not that it always agrees, nor that it always refuses, but that it can make a trade-off explicit and decide with the cost in plain view — including the conditional yes that owns an exception rather than hiding it.
+Architecture governance is the mechanism that makes good analysis stick — the coordinating function that ensures decisions made for the whole are honoured by the parts. Its instrument, the Architecture Review Board, works only when three things are real: a clear threshold that says what it reviews and what it delegates, genuine authority so that “no” means no, and honesty about whether it is a design authority or an advisory function. Its characteristic failure is Architecture Theatre — the performance of control without the substance, recognisable by its inability to name a single decision it has prevented or reversed. The mark of a board that is actually governing is not that it always agrees, nor that it always refuses, but that it can make a trade-off explicit and decide with the cost in plain view — including the conditional yes that owns an exception rather than hiding it.
 
 **Next:** Chapter 29 turns to a distinction that governance depends on but that is widely muddled — the difference between what an architecture needs (the building block) and what implements it (the solution) — and why getting the order wrong drives bad procurement.
 
@@ -78,6 +78,6 @@ Architecture governance is the mechanism that makes good analysis stick — the 
 
 ## Further Reading
 
-- **The Open Group — TOGAF Standard: Architecture Governance** (opengroup.org): The formal model of governance, the Architecture Board, and compliance. Read it for the structure, but pair it with this chapter's emphasis on authority and the theatre failure mode, which the standard treats only lightly.
-- **Gregor Hohpe — The Software Architect Elevator** (O'Reilly, 2020): Hohpe's chapters on architecture as a control system, and on the difference between making decisions and being seen to make them, are the best available antidote to Architecture Theatre.
+- **The Open Group — TOGAF Standard: Architecture Governance** (opengroup.org): The formal model of governance, the Architecture Board, and compliance. Read it for the structure, but pair it with this chapter’s emphasis on authority and the theatre failure mode, which the standard treats only lightly.
+- **Gregor Hohpe — The Software Architect Elevator** (O’Reilly, 2020): Hohpe’s chapters on architecture as a control system, and on the difference between making decisions and being seen to make them, are the best available antidote to Architecture Theatre.
 - **Niek de Visscher — writing on connection over control** (see Chapter 51): The argument that governance positioned as control produces worse outcomes than governance positioned as connection is directly relevant to designing an ARB that teams cooperate with rather than route around.

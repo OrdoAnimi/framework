@@ -1,4 +1,4 @@
-# Chapter 27: Governance That Terminates
+# Chapter 27 — Governance That Terminates
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

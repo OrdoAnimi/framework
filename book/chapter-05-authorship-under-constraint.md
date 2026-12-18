@@ -1,4 +1,4 @@
-# Chapter 5: Authorship Under Constraint
+# Chapter 5 — Authorship Under Constraint
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

@@ -1,4 +1,4 @@
-# Chapter 28: The Truth Flow Index
+# Chapter 28 — The Truth Flow Index
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

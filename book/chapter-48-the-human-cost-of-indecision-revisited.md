@@ -1,4 +1,4 @@
-# Chapter 48: The Human Cost of Indecision Revisited
+# Chapter 48 — The Human Cost of Indecision Revisited
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

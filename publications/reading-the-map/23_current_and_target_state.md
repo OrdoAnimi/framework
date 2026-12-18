@@ -1,4 +1,4 @@
-# Chapter 23: Current State and Target State
+# Chapter 23 — Current State and Target State
 
 *Part 3 · The Core Concepts*
 
@@ -30,7 +30,7 @@ The instinct, once you start documenting, is to keep going. Every system has ano
 
 The goal of the baseline is **decision support**. You document the current state to the level of detail required to make the decisions in front of you — no more. If you are planning a VMware exit, you need to know which workloads run on VMware, what they depend on, and what depends on them. You do not need to document the internal data model of every application, because that level of detail does not change the migration decision.
 
-The test for whether the baseline is detailed enough is not "have we documented everything?" It is "can we make the decisions the vision requires?" When the answer is yes, the baseline is done, regardless of how much remains undocumented. The rest can be documented later, when a decision requires it.
+The test for whether the baseline is detailed enough is not “have we documented everything?” It is “can we make the decisions the vision requires?” When the answer is yes, the baseline is done, regardless of how much remains undocumented. The rest can be documented later, when a decision requires it.
 
 This is uncomfortable for the completionist temperament that architecture often attracts. But a baseline scoped to the decision is the difference between an architecture function that moves and one that documents.
 
@@ -40,9 +40,9 @@ This is uncomfortable for the completionist temperament that architecture often 
 
 If the current state has a pull towards excessive detail, the target state has a pull towards fantasy — and a pull towards disagreement, because different stakeholders want different futures.
 
-The target state is where the organisation's tensions become visible. The CFO's target state is the cheapest one that works. The clinical director's target state is the one that disrupts care the least. The infrastructure team's target state is the one they can actually deliver with the people they have. The digital team's target state is the most modern one. These are not the same picture, and pretending they are is how target states become fiction.
+The target state is where the organisation’s tensions become visible. The CFO’s target state is the cheapest one that works. The clinical director’s target state is the one that disrupts care the least. The infrastructure team’s target state is the one they can actually deliver with the people they have. The digital team’s target state is the most modern one. These are not the same picture, and pretending they are is how target states become fiction.
 
-An honest target state does not resolve these tensions by ignoring them. It makes them explicit and forces a decision. The architect's job is not to invent the target alone; it is to surface the competing targets, show their trade-offs, and help the organisation choose one it can actually commit to.
+An honest target state does not resolve these tensions by ignoring them. It makes them explicit and forces a decision. The architect’s job is not to invent the target alone; it is to surface the competing targets, show their trade-offs, and help the organisation choose one it can actually commit to.
 
 A target state that everyone agreed to instantly is usually a target state that means different things to different people. Real agreement is reached through visible trade-off, and it tends to feel like loss — because choosing one future means declining others.
 
@@ -50,7 +50,7 @@ A target state that everyone agreed to instantly is usually a target state that 
 
 ## Holding the Tension at Meridian
 
-*Meridian's current state is, unusually, well understood by the time the EA begins the target-state work. The capability heat map, the application portfolio, the data assessment, and the integration map from the preceding work give an honest baseline: 94 applications, 34 point-to-point integrations, fragmented data with 23 of 31 entities unowned, aging infrastructure, no cloud, dual EPR. The baseline is not complete — eleven applications still have no documented owner — but it is sufficient for the decisions in front of the organisation. The EA resists the pull to make it more complete than the decisions require.*
+*Meridian’s current state is, unusually, well understood by the time the EA begins the target-state work. The capability heat map, the application portfolio, the data assessment, and the integration map from the preceding work give an honest baseline: 94 applications, 34 point-to-point integrations, fragmented data with 23 of 31 entities unowned, aging infrastructure, no cloud, dual EPR. The baseline is not complete — eleven applications still have no documented owner — but it is sufficient for the decisions in front of the organisation. The EA resists the pull to make it more complete than the decisions require.*
 
 *The target state is where the difficulty lives. Three are in contention.*
 
@@ -60,7 +60,7 @@ A target state that everyone agreed to instantly is usually a target state that 
 
 *The clinically-led target is whatever disrupts patient care the least, which in practice means changing as little as possible — a target state that is really a defence of the current state.*
 
-*The EA's contribution is not to pick a winner. It is to make the three targets visible side by side, with their costs and their consequences, so the leadership team can see that they are choosing between real alternatives rather than discovering a single obvious answer. The chosen target — a cloud platform now, with EPR consolidation and integration modernisation sequenced as later waves — is none of the three in pure form. It is a negotiated target that holds the infrastructure team's urgency, the digital team's destination, and the clinical team's caution in a sequence they can all live with. It became achievable only once the tension was made explicit rather than wished away.*
+*The EA’s contribution is not to pick a winner. It is to make the three targets visible side by side, with their costs and their consequences, so the leadership team can see that they are choosing between real alternatives rather than discovering a single obvious answer. The chosen target — a cloud platform now, with EPR consolidation and integration modernisation sequenced as later waves — is none of the three in pure form. It is a negotiated target that holds the infrastructure team’s urgency, the digital team’s destination, and the clinical team’s caution in a sequence they can all live with. It became achievable only once the tension was made explicit rather than wished away.*
 
 ---
 
@@ -76,11 +76,11 @@ The useful pattern is: baseline precise enough to support the decision; target c
 
 ## Translator Panel
 
-> **TOGAF says:** "The Baseline Architecture describes the existing architecture; the Target Architecture describes the desired future state. Phases B, C, and D develop both across the business, data, application, and technology domains."
+> **TOGAF says:** “The Baseline Architecture describes the existing architecture; the Target Architecture describes the desired future state. Phases B, C, and D develop both across the business, data, application, and technology domains.”
 >
 > **What that means:** For each domain, you describe what you have and what you want. The method is deliberately symmetrical, but the practice should not be — document the baseline to the depth the decision needs, and the target to the clarity the direction needs, and stop.
 
-> **Stakeholders say:** "Can't we just fix what we have rather than do all this documentation?"
+> **Stakeholders say:** “Can’t we just fix what we have rather than do all this documentation?”
 >
 > **What that means:** Sometimes, yes — if the change is small and contained, a full baseline-and-target exercise is overkill. The honest answer depends on scope. For a single-system change, fix it. For anything that touches multiple systems, the few weeks spent establishing where you are and where you are going will save you from designing a path through dependencies you did not know existed.
 
@@ -88,7 +88,7 @@ The useful pattern is: baseline precise enough to support the decision; target c
 
 ## The Key Idea
 
-Architecture lives in the gap between the current state and the target state, and the discipline is to keep both honest. The baseline has a gravitational pull towards exhaustive completeness that must be resisted: document the current state to the level of detail the decision requires and no further. The target state has a pull towards fantasy and a tendency to mean different things to different stakeholders: surface the competing targets, make their trade-offs explicit, and help the organisation commit to one it can actually reach. Hold the two at matching, decision-appropriate levels of detail, and fill in the target progressively rather than all at once. The gap between the two pictures is not a problem to be eliminated — it is the architecture's actual work.
+Architecture lives in the gap between the current state and the target state, and the discipline is to keep both honest. The baseline has a gravitational pull towards exhaustive completeness that must be resisted: document the current state to the level of detail the decision requires and no further. The target state has a pull towards fantasy and a tendency to mean different things to different stakeholders: surface the competing targets, make their trade-offs explicit, and help the organisation commit to one it can actually reach. Hold the two at matching, decision-appropriate levels of detail, and fill in the target progressively rather than all at once. The gap between the two pictures is not a problem to be eliminated — it is the architecture’s actual work.
 
 **Next:** Chapter 24 turns to the instrument that makes the gap visible and actionable — gap analysis — and explains why the most important gaps are rarely the most obvious ones.
 
@@ -96,6 +96,6 @@ Architecture lives in the gap between the current state and the target state, an
 
 ## Further Reading
 
-- **The Open Group — TOGAF Standard: Phases B–D** (opengroup.org): The architecture-development phases where baseline and target are produced for each domain. The guidance on level of detail is light, which is why this chapter's emphasis on decision-appropriate scoping matters in practice.
-- **Gregor Hohpe — The Software Architect Elevator** (O'Reilly, 2020): Hohpe's discussion of operating at different altitudes — from the engine room to the boardroom — is the clearest available treatment of why baseline and target are documented at different levels of abstraction.
+- **The Open Group — TOGAF Standard: Phases B–D** (opengroup.org): The architecture-development phases where baseline and target are produced for each domain. The guidance on level of detail is light, which is why this chapter’s emphasis on decision-appropriate scoping matters in practice.
+- **Gregor Hohpe — The Software Architect Elevator** (O’Reilly, 2020): Hohpe’s discussion of operating at different altitudes — from the engine room to the boardroom — is the clearest available treatment of why baseline and target are documented at different levels of abstraction.
 - **Eli Goldratt — The Goal** (North River Press, 1984): A novel about constraints and improvement. Its core lesson — that you improve a system by understanding where it actually is before deciding where it should go — is the current-state discipline in narrative form.

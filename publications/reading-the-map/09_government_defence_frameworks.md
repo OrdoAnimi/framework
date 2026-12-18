@@ -1,4 +1,4 @@
-# Government and Defence Frameworks
+# Chapter 9 — Government and Defence Frameworks
 
 *Part 2 · The Frameworks Explained*
 
@@ -14,7 +14,7 @@ The first is interoperability at scale. A defence system built by one contractor
 
 The second is procurement governance. Government procurement rules require that architecture descriptions meet specific standards before contracts are awarded. A supplier cannot simply produce a diagram in their preferred format. They must produce architecture artefacts that conform to the mandated framework so that government evaluators can compare them consistently.
 
-The third is long-term programme management. Government programmes often run for ten to twenty years. The architecture frameworks that govern them must support continuity across changes in government, changes in contractors, and changes in technology. TOGAF's ADM can support this but government frameworks add the specific views and artefacts that long-running multi-contractor programmes need.
+The third is long-term programme management. Government programmes often run for ten to twenty years. The architecture frameworks that govern them must support continuity across changes in government, changes in contractors, and changes in technology. TOGAF’s ADM can support this but government frameworks add the specific views and artefacts that long-running multi-contractor programmes need.
 
 ## FEAF — the US Federal Enterprise Architecture Framework
 
@@ -44,11 +44,11 @@ Meridian is an NHS organisation, not a defence contractor. The EA will never dir
 
 ## Translator Panel
 
-> **Colleagues say:** "We need an OV-1" (or a specific viewpoint).
+> **Colleagues say:** “We need an OV-1” (or a specific viewpoint).
 >
 > **What that means:** Vocabulary from DODAF, MODAF, or NAF — they are asking for a particular operational view. Recognising the term lets you give them what they need without adopting the whole defence framework.
 
-> **People say:** "Shouldn't we be using FEAF or DODAF?"
+> **People say:** “Shouldn’t we be using FEAF or DODAF?”
 >
 > **What that means:** Right in government and defence, where they are mandated; usually disproportionate elsewhere. Outside those sectors, borrow the discipline — viewpoints tailored to specific stakeholders — without the mandated volume of detail.
 
@@ -56,7 +56,7 @@ Meridian is an NHS organisation, not a defence contractor. The EA will never dir
 
 ## The Key Idea
 
-The government and defence frameworks — FEAF in the US federal government, DODAF for US defence, MODAF for the UK, NAF for NATO — exist because public-sector and multinational programmes need a common, mandated way to describe and compare architectures across contractors and nations. Their organising idea, the viewpoint (a description tailored to a specific stakeholder's concern), is genuinely useful everywhere. Their mandated comprehensiveness is not: outside the sectors that require it, populating every prescribed view is disproportionate. The transferable lesson is the viewpoint discipline; the frameworks themselves you adopt only when the sector demands them.
+The government and defence frameworks — FEAF in the US federal government, DODAF for US defence, MODAF for the UK, NAF for NATO — exist because public-sector and multinational programmes need a common, mandated way to describe and compare architectures across contractors and nations. Their organising idea, the viewpoint (a description tailored to a specific stakeholder’s concern), is genuinely useful everywhere. Their mandated comprehensiveness is not: outside the sectors that require it, populating every prescribed view is disproportionate. The transferable lesson is the viewpoint discipline; the frameworks themselves you adopt only when the sector demands them.
 
 **Next:** Chapter 10 turns to SABSA — the framework that treats security as an architecture domain in its own right.
 

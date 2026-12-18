@@ -1,4 +1,4 @@
-# Chapter 41: What the Decisive Organisation Looks Like
+# Chapter 41 — What the Decisive Organisation Looks Like
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

@@ -1,4 +1,4 @@
-# Chapter 37: Ownership Flow
+# Chapter 37 — Ownership Flow
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

@@ -18,7 +18,7 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **Most important thing to look for:** The trace from a red Level 1 cell down to its application, data, or ownership cause — and the unowned capabilities that are blank rather than coloured.
 
-> *Meridian:* "Manage patient information" is red at Level 1 → "maintain patient identity" deepest red at Level 2 → traces to dual EPR and absent master at the application/data layers. Clinical-care capabilities are green: the organisation has an information problem, not a clinical one.
+> *Meridian:* “Manage patient information” is red at Level 1 → “maintain patient identity” deepest red at Level 2 → traces to dual EPR and absent master at the application/data layers. Clinical-care capabilities are green: the organisation has an information problem, not a clinical one.
 
 ---
 
@@ -44,7 +44,7 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **Ask:** What if this step fails? What if it is slow rather than failed? What state is the system left in if the sequence stops here?
 
-**Most important thing to look for:** The failure paths — what the diagram does *not* show happening when each step goes wrong. This is the diagram's whole power.
+**Most important thing to look for:** The failure paths — what the diagram does *not* show happening when each step goes wrong. This is the diagram’s whole power.
 
 > *Meridian:* The nurse-in-the-field record access works on the happy path. Read for failure: auth unreachable in poor coverage leaves no record; a slow EPR freezes the screen with no feedback; partial failure leaves a logged-in session with no data. All patient-safety issues invisible on the happy path.
 
@@ -58,9 +58,9 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **Ask:** Who owns this decision and by what rule? Where does flow get stuck? Are there states with no exit?
 
-**Most important thing to look for:** The decision point with no owner or no criterion — the classic process pathology, invisible as a shape but glaring once you ask "who decides this?"
+**Most important thing to look for:** The decision point with no owner or no criterion — the classic process pathology, invisible as a shape but glaring once you ask “who decides this?”
 
-> *Meridian:* The referral process has three unowned decisions — eligibility (assessed inconsistently by source), prioritisation (no shared rule), and a "hold for review" state with no exit arrow (the source of genuinely lost referrals). The backlog was a decision-ownership problem, not a capacity problem.
+> *Meridian:* The referral process has three unowned decisions — eligibility (assessed inconsistently by source), prioritisation (no shared rule), and a “hold for review” state with no exit arrow (the source of genuinely lost referrals). The backlog was a decision-ownership problem, not a capacity problem.
 
 ---
 
@@ -74,7 +74,7 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **Most important thing to look for:** The vertical trace — the single thread from business need to fragile infrastructure that no other diagram shows in one picture.
 
-> *Meridian:* "Community nursing" business service → realised partly by the caseload spreadsheet (which the view refuses to hide) → served by an unresilient file server. One traceable line from clinical service to single point of failure.
+> *Meridian:* “Community nursing” business service → realised partly by the caseload spreadsheet (which the view refuses to hide) → served by an unresilient file server. One traceable line from clinical service to single point of failure.
 
 ---
 
@@ -96,11 +96,11 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **What it shows:** Components plotted by value-chain position (vertical: closer to user need = higher) and evolution (horizontal: Genesis → Custom → Product → Commodity).
 
-**Read:** Each component's horizontal position (how to treat it) and its direction of movement (what is commoditising).
+**Read:** Each component’s horizontal position (how to treat it) and its direction of movement (what is commoditising).
 
 **Ask:** Are we treating this as its maturity warrants — building what we should buy, or bespoke-managing what we should consume as a utility? Where is the genesis frontier worth investing in?
 
-**Most important thing to look for:** The mismatch between a component's evolutionary stage and how the organisation handles it.
+**Most important thing to look for:** The mismatch between a component’s evolutionary stage and how the organisation handles it.
 
 > *Meridian:* Compute is a commodity being run as a bespoke product (the VMware crisis); the EPR is a Product to buy and consolidate, not build; community/acute care coordination is near-genesis — the one place bespoke effort might create advantage.
 
@@ -114,7 +114,7 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 **Ask:** Where are the safe stopping points? Why this order — dependency, risk, or value? What stops a project ignoring this? Does precision honestly decrease with distance?
 
-**Most important thing to look for:** The governance mechanism — "what stops a project from ignoring this sequence?" A roadmap without an answer is a wish list.
+**Most important thing to look for:** The governance mechanism — “what stops a project from ignoring this sequence?” A roadmap without an answer is a wish list.
 
 > *Meridian:* Five waves, dependency-driven (platform+governance → low-risk migration → identity → consolidation → integration), three survivable transition states, ARB enforcement with a track record, and honestly vague later waves. It survives critical reading because it was built to.
 
@@ -122,4 +122,4 @@ One annotated reference for each diagram type from Part 4, all using Meridian He
 
 ## The General Reading Discipline
 
-Across all seven diagram types, the same meta-skill applies: **read for what is not shown, not just what is**. The omitted dependency, the absent failure path, the unowned decision, the missing governance, the hidden mismatch. Every diagram is drawn at a level of abstraction that hides something, and the literate reader's most valuable question is always some version of "what has been left out, and does the omission matter?"
+Across all seven diagram types, the same meta-skill applies: **read for what is not shown, not just what is**. The omitted dependency, the absent failure path, the unowned decision, the missing governance, the hidden mismatch. Every diagram is drawn at a level of abstraction that hides something, and the literate reader’s most valuable question is always some version of “what has been left out, and does the omission matter?”

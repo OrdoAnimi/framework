@@ -1,4 +1,4 @@
-# Chapter 45: Measuring the Decisive Organisation
+# Chapter 45 — Measuring the Decisive Organisation
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

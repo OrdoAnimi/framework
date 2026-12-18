@@ -4,7 +4,7 @@
 
 ---
 
-The frameworks and adjacent disciplines covered in the book, side by side. Use this to place any framework in context — what kind of thing it is, what it is for, and where its limits are. The frameworks are not competitors; they occupy different categories (see Chapter 21). The "type" column names the category.
+The frameworks and adjacent disciplines covered in the book, side by side. Use this to place any framework in context — what kind of thing it is, what it is for, and where its limits are. The frameworks are not competitors; they occupy different categories (see Chapter 21). The “type” column names the category.
 
 ---
 
@@ -12,23 +12,23 @@ The frameworks and adjacent disciplines covered in the book, side by side. Use t
 
 | Framework | Type | Origin | Primary purpose | Best used for | Known limitation |
 |---|---|---|---|---|---|
-| **Zachman** | Classification | John Zachman, IBM, 1987 | Classify the kinds of description an enterprise needs | Checking completeness; resolving "we're talking past each other" | Describes, does not tell you how to build; ceremonial if all 36 cells are populated |
+| **Zachman** | Classification | John Zachman, IBM, 1987 | Classify the kinds of description an enterprise needs | Checking completeness; resolving “we’re talking past each other” | Describes, does not tell you how to build; ceremonial if all 36 cells are populated |
 | **TOGAF** | Method | The Open Group, 1995 | A repeatable method (the ADM) for developing architecture | A shared vocabulary and defensible sequence | Heavy if run in full; designed for large enterprises, not small fast ones |
 | **ADM** | Method (within TOGAF) | The Open Group | The phase cycle: vision → domains → roadmap → governance | Structuring the thinking, selectively | Becomes ritual if every phase is performed regardless of need |
 | **ArchiMate** | Notation | The Open Group, 2009 | A standard visual language across business, app, technology | Diagrams others can read; the vertical trace | Dense views become unreadable; needs the single-thread reading technique |
 | **SABSA** | Domain (security) | Sherwood et al., 1990s | Trace security controls to business risk | Security architecture connected to business risk | Often absent; can be heavyweight for small organisations |
 | **BIZBOK** | Domain (business) | Business Architecture Guild | Business architecture practice, incl. capability mapping | Capability maps, value streams, business-layer depth | Abstract; value depends on connecting it to real decisions |
-| **SAP EA Framework** | Domain (vendor) | SAP | Architecture aligned to the SAP landscape | Organisations with a large SAP estate | Naturally centred on SAP's own technology |
+| **SAP EA Framework** | Domain (vendor) | SAP | Architecture aligned to the SAP landscape | Organisations with a large SAP estate | Naturally centred on SAP’s own technology |
 | **Wardley Mapping** | Strategy / evolution | Simon Wardley, 2005 | Reason about evolution and what to build vs. buy | Strategic positioning; build/buy/commodity decisions | Subjective placement; takes practice to read and draw well |
 | **ITIL** | Operating / service mgmt | UK Government (CCTA), 1989 | Manage IT services in operation | Running what architecture builds; incident/change | Downstream of architecture; can ossify into process for its own sake |
-| **COBIT** | Governance | ISACA, 1996 | Govern the enterprise's use of IT | Control environment; audit alignment | Control-heavy; often invoked only at audit time |
+| **COBIT** | Governance | ISACA, 1996 | Govern the enterprise’s use of IT | Control environment; audit alignment | Control-heavy; often invoked only at audit time |
 | **Government/Defence (FEAF, DODAF, MODAF, NAF)** | Method/reference (sector) | US/UK governments, 1990s–2000s | Architecture for government and defence estates | Public-sector and defence contexts | Mandated detail can be disproportionate outside those sectors |
 
 ---
 
 ## How to Read This Table
 
-**Match the category to the question.** The "type" column is the most useful. A strategy question reaches for Wardley; a method question for the ADM; a classification question for Zachman; a governance question for COBIT. Asking "which framework?" without first asking "which category of question?" is the category error of Chapter 21.
+**Match the category to the question.** The “type” column is the most useful. A strategy question reaches for Wardley; a method question for the ADM; a classification question for Zachman; a governance question for COBIT. Asking “which framework?” without first asking “which category of question?” is the category error of Chapter 21.
 
 **No framework does everything.** Each is strong within its category and silent outside it. TOGAF gives you a method but not a notation; ArchiMate gives you a notation but not a method; Zachman gives you a taxonomy but neither. A working practice combines several.
 

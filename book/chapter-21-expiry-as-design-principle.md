@@ -1,4 +1,4 @@
-# Chapter 21: Expiry as Design Principle
+# Chapter 21 — Expiry as Design Principle
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

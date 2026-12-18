@@ -1,4 +1,4 @@
-# Chapter 31: The Repository as Decision Infrastructure
+# Chapter 31 — The Repository as Decision Infrastructure
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

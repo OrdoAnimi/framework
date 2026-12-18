@@ -1,4 +1,4 @@
-# Chapter 25: Deviation as Information
+# Chapter 25 — Deviation as Information
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

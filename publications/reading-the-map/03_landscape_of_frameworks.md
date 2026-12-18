@@ -39,15 +39,15 @@ The landscape sorts into a handful of categories. The table below places each fr
 | FEAF / DODAF / MODAF / NAF | Domain — government & defence | Architecture for public-sector and defence estates |
 | Wardley Mapping | Adjacent — strategy | Reasoning about evolution and what to build versus buy |
 | ITIL | Adjacent — service management | Running the services that architecture builds |
-| COBIT | Adjacent — governance | Governing the enterprise's use of IT |
+| COBIT | Adjacent — governance | Governing the enterprise’s use of IT |
 
-Read down the "type" column rather than the list of names: it is the category, not the brand, that tells you what a framework will and will not do for you.
+Read down the “type” column rather than the list of names: it is the category, not the brand, that tells you what a framework will and will not do for you.
 
 ## A note on the relationship between frameworks
 
 The frameworks in this table are not competitors. They address different aspects of the same broader challenge. An organisation can use TOGAF as its development methodology, ArchiMate as its notation standard, SABSA for security architecture, COBIT for IT governance, and ITIL for service management. These are not contradictory choices. They are complementary instruments, each operating at a different layer of the enterprise.
 
-In practice, most organisations do not formally adopt every framework. They use what serves their context and ignore the rest. A small technology company might use TOGAF's ADM selectively, produce architecture diagrams in Lucidchart with informal notation, and have no formal governance framework at all. A government defence agency might operate under DODAF mandates with SABSA for security, formal COBIT governance, and ITIL for service management. Both approaches can be correct for their context.
+In practice, most organisations do not formally adopt every framework. They use what serves their context and ignore the rest. A small technology company might use TOGAF’s ADM selectively, produce architecture diagrams in Lucidchart with informal notation, and have no formal governance framework at all. A government defence agency might operate under DODAF mandates with SABSA for security, formal COBIT governance, and ITIL for service management. Both approaches can be correct for their context.
 
 The important thing is not which frameworks you use but whether you understand what each one is for. A framework applied to the wrong problem produces overhead without benefit. A framework applied to the right problem in the right context produces clarity and coherence.
 
@@ -65,13 +65,13 @@ For now, the landscape is visible. You know what exists. In Part 2, we walk thro
 
 ## Translator Panel
 
-> **People say:** "Which framework should we adopt?"
+> **People say:** “Which framework should we adopt?”
 >
 > **What that means:** Usually the wrong question. Ask first which *category* of problem you have — classification, method, notation, domain, strategy, or governance — because that is what tells you which framework will help and which will just add overhead.
 
-> **Vendors say:** "Our framework covers the whole lifecycle."
+> **Vendors say:** “Our framework covers the whole lifecycle.”
 >
-> **What that means:** No single framework does. Each is strong in its category and silent outside it; "covers everything" usually means "thin everywhere." The landscape is a toolkit, not a contest, and the mature practice combines several.
+> **What that means:** No single framework does. Each is strong in its category and silent outside it; “covers everything” usually means “thin everywhere.” The landscape is a toolkit, not a contest, and the mature practice combines several.
 
 ---
 
@@ -85,6 +85,6 @@ The framework landscape looks crowded, but it organises cleanly once you sort by
 
 ## Further Reading
 
-- **Appendix B — Framework Comparison Table** (this book): The full version of this chapter's at-a-glance table, with origins, best uses, and known limits for each framework.
+- **Appendix B — Framework Comparison Table** (this book): The full version of this chapter’s at-a-glance table, with origins, best uses, and known limits for each framework.
 - **Roger Sessions — A Comparison of the Top Four Enterprise-Architecture Methodologies** (objectwatch.com): An older but still-useful essay that treats the major frameworks as complementary lenses rather than rivals.
 - **The Open Group — TOGAF Standard, on using TOGAF with other frameworks** (opengroup.org): Explicit guidance that TOGAF is designed to be combined with Zachman, ArchiMate, and domain frameworks — the point this chapter rests on.

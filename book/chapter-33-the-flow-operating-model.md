@@ -1,4 +1,4 @@
-# Chapter 33: The Flow Operating Model
+# Chapter 33 — The Flow Operating Model
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

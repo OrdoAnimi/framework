@@ -1,4 +1,4 @@
-# Chapter 22: Ownership as Load-Bearing Structure
+# Chapter 22 — Ownership as Load-Bearing Structure
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

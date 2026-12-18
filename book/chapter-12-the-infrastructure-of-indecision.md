@@ -1,4 +1,4 @@
-# Chapter 12: The Infrastructure of Indecision
+# Chapter 12 — The Infrastructure of Indecision
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

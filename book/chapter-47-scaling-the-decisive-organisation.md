@@ -1,4 +1,4 @@
-# Chapter 47: Scaling the Decisive Organisation
+# Chapter 47 — Scaling the Decisive Organisation
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

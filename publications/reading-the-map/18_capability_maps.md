@@ -1,4 +1,4 @@
-# Chapter 18: Capability Maps in Practice
+# Chapter 18 — Capability Maps in Practice
 
 *Part 3 · The Core Concepts*
 
@@ -34,7 +34,7 @@ The map is not an org chart. Finance and Procurement appears once, even though t
 
 A first-pass capability map does not require months of research. It requires two or three workshops with people who actually run operations, a facilitator who can keep the conversation at the right level of abstraction, and enough intellectual honesty to name capabilities as they are rather than as the organisation wishes they were.
 
-The most common failure mode in capability mapping workshops is slipping from capabilities to processes. A process is a sequence of steps. A capability is an ability. "Process a referral" is a process. "Referral Management" is a capability. The distinction matters because capabilities are stable across process changes — Meridian will always need Referral Management capability, even if the process by which referrals are managed changes completely when the new EPR goes live.
+The most common failure mode in capability mapping workshops is slipping from capabilities to processes. A process is a sequence of steps. A capability is an ability. “Process a referral” is a process. “Referral Management” is a capability. The distinction matters because capabilities are stable across process changes — Meridian will always need Referral Management capability, even if the process by which referrals are managed changes completely when the new EPR goes live.
 
 The second failure mode is mapping the org chart rather than the capabilities. If every Level 1 box corresponds exactly to a department, the map is reflecting organisational structure rather than business capability. Capabilities cut across departmental lines. A map that does not do that has not been pushed far enough.
 
@@ -56,7 +56,7 @@ The standard assessment uses a four-point scale:
 
 **Strong** — the capability is a genuine organisational strength. It delivers consistently, efficiently, and to a standard that the organisation is confident in.
 
-The assessment is conducted through structured conversations with the people who run each capability — not through IT surveys or system audits. The question is not "does the system work?" It is "can the organisation do this reliably?" Those are different questions with frequently different answers.
+The assessment is conducted through structured conversations with the people who run each capability — not through IT surveys or system audits. The question is not “does the system work?” It is “can the organisation do this reliably?” Those are different questions with frequently different answers.
 
 ---
 
@@ -68,7 +68,7 @@ Inadequate capabilities are red. Developing capabilities are amber. Adequate cap
 
 The heat map is the artefact that makes capability assessment communicable to people who will not read a fifty-page analysis. A board member who would not engage with a detailed systems review will look at a heat map and immediately ask why Clinical Documentation and Patient Scheduling are both red. That question is the beginning of an architectural conversation that could not have started from a project proposal or a budget request.
 
-*Meridian's first heat map produces an uncomfortable picture. Seven of the eleven Level 1 capabilities are red or amber. Clinical Documentation is red — partly because of the dual-EPR problem, partly because document scanning and management are handled by a system that has not been updated in six years. Patient Scheduling is amber — it works but differently across the 180 sites, with no consistent process and no single view of capacity. Referral Management is red — the paper referral process for community services has never been digitised. Information and Analytics is red — Meridian cannot produce a reliable report of its own activity without a week of manual data extraction and reconciliation. Technology Services is amber — the VMware crisis has been known for eighteen months and the response has been reactive rather than planned. The heat map does not contain a single piece of information that individual teams did not already know. What it does is make all of that information visible in one place, at one moment, to the same audience. That is its value.*
+*Meridian’s first heat map produces an uncomfortable picture. Seven of the eleven Level 1 capabilities are red or amber. Clinical Documentation is red — partly because of the dual-EPR problem, partly because document scanning and management are handled by a system that has not been updated in six years. Patient Scheduling is amber — it works but differently across the 180 sites, with no consistent process and no single view of capacity. Referral Management is red — the paper referral process for community services has never been digitised. Information and Analytics is red — Meridian cannot produce a reliable report of its own activity without a week of manual data extraction and reconciliation. Technology Services is amber — the VMware crisis has been known for eighteen months and the response has been reactive rather than planned. The heat map does not contain a single piece of information that individual teams did not already know. What it does is make all of that information visible in one place, at one moment, to the same audience. That is its value.*
 
 ---
 
@@ -78,9 +78,9 @@ A capability map without an application portfolio mapping is incomplete. The map
 
 The cross-mapping is produced by asking, for each capability: which applications currently support this capability? The answers reveal three things.
 
-**Over-supported capabilities** — capabilities served by multiple competing applications. Meridian's Clinical Documentation capability is served by two EPR systems, a legacy clinical portal, a document management platform, and four departmental databases. The capability fragmentation is explained by the application fragmentation. Consolidating the capability requires consolidating the applications — and that requires understanding which application is doing what, for whom, and whether any of it can be safely removed.
+**Over-supported capabilities** — capabilities served by multiple competing applications. Meridian’s Clinical Documentation capability is served by two EPR systems, a legacy clinical portal, a document management platform, and four departmental databases. The capability fragmentation is explained by the application fragmentation. Consolidating the capability requires consolidating the applications — and that requires understanding which application is doing what, for whom, and whether any of it can be safely removed.
 
-**Under-supported capabilities** — capabilities with no application support, or with application support so inadequate that the capability is effectively running on manual effort. Meridian's Referral Management capability is in this position for community services. There is no system. There is a spreadsheet, a shared inbox, and a lot of phone calls.
+**Under-supported capabilities** — capabilities with no application support, or with application support so inadequate that the capability is effectively running on manual effort. Meridian’s Referral Management capability is in this position for community services. There is no system. There is a spreadsheet, a shared inbox, and a lot of phone calls.
 
 **Correctly supported capabilities** — capabilities served by a single well-functioning application whose cost and performance are proportionate to the importance of the capability. These are the green cells in the heat map with a clean application mapping. They are also the capabilities that should be left alone while the red and amber capabilities receive investment.
 
@@ -92,27 +92,27 @@ The cross-mapping is produced by asking, for each capability: which applications
 
 The heat map, combined with the application portfolio mapping, produces the input to the investment prioritisation conversation.
 
-Not all red capabilities are equal. The prioritisation question is not simply "which capabilities are weakest?" It is "which weak capabilities carry the most business risk if they are not improved?" A weak capability in a non-differentiating area — Facilities Management, say — carries different risk than a weak capability at the heart of clinical service delivery.
+Not all red capabilities are equal. The prioritisation question is not simply “which capabilities are weakest?” It is “which weak capabilities carry the most business risk if they are not improved?” A weak capability in a non-differentiating area — Facilities Management, say — carries different risk than a weak capability at the heart of clinical service delivery.
 
 The framework for prioritisation has three dimensions.
 
-**Strategic importance** — how central is this capability to the organisation's mission? For Meridian, Clinical Documentation and Patient Scheduling are core. Facilities Management is important but not differentiating.
+**Strategic importance** — how central is this capability to the organisation’s mission? For Meridian, Clinical Documentation and Patient Scheduling are core. Facilities Management is important but not differentiating.
 
 **Current performance** — how inadequate is the capability today? Red capabilities need investment more urgently than amber.
 
 **Risk trajectory** — is the gap getting wider? A capability that is developing slowly under current investment is different from one that is actively deteriorating because the platform supporting it is failing.
 
-*Meridian's prioritisation exercise produces a top-three list: Clinical Documentation (red, core, platform failing), Referral Management for community services (red, strategic gap, no digital capability at all), and Information and Analytics (red, blocking every governance and planning conversation the trust needs to have). The VMware exit programme addresses the platform risk underneath Clinical Documentation. The EA recommends that the community services referral system is the next capital investment case. Information and Analytics requires a data architecture decision before a technology decision — which data is authoritative, where it lives, and who is responsible for it. That decision leads directly to the next chapter.*
+*Meridian’s prioritisation exercise produces a top-three list: Clinical Documentation (red, core, platform failing), Referral Management for community services (red, strategic gap, no digital capability at all), and Information and Analytics (red, blocking every governance and planning conversation the trust needs to have). The VMware exit programme addresses the platform risk underneath Clinical Documentation. The EA recommends that the community services referral system is the next capital investment case. Information and Analytics requires a data architecture decision before a technology decision — which data is authoritative, where it lives, and who is responsible for it. That decision leads directly to the next chapter.*
 
 ---
 
 ## Translator Panel
 
-> **BIZBOK says:** "A capability assessment evaluates the current state of each business capability against the target state required to deliver the organisation's strategic objectives, typically using a maturity or performance scale."
+> **BIZBOK says:** “A capability assessment evaluates the current state of each business capability against the target state required to deliver the organisation’s strategic objectives, typically using a maturity or performance scale.”
 >
 > **What that means:** Once you have named your capabilities, you assess how well you can actually do each one today. The assessment is not about whether a system exists — it is about whether the capability reliably delivers the outcome it is supposed to. The gap between current and required performance is what drives investment decisions.
 
-> **Architects say:** "We need to heat-map this against the application portfolio before we take it to the investment board."
+> **Architects say:** “We need to heat-map this against the application portfolio before we take it to the investment board.”
 >
 > **What that means:** The capability assessment tells you which capabilities are underperforming. The application mapping tells you which systems are responsible for that underperformance. Before proposing investment, you need to show the connection — this capability is red because this application is inadequate, and fixing the application is what will move the capability from red to green. Without that connection, the investment case is speculative.
 
@@ -122,7 +122,7 @@ The framework for prioritisation has three dimensions.
 
 A capability map is not a picture of the organisation. It is a decision-making instrument. Built honestly, assessed rigorously, and connected to the application portfolio, it produces the clearest available answer to the question that every IT investment decision is trying to answer: where does the organisation most need to improve its ability to do the things that matter, and what technology change would most improve that ability? The heat map makes that answer visible to anyone in the room — not just the architects.
 
-**Next:** Chapter 19 moves to data architecture — the second domain in the BDAT stack, and the one most commonly underdeveloped. What data architecture is, why it is harder than it looks, and what Meridian's data situation actually reveals about the limits of application-level thinking.
+**Next:** Chapter 19 moves to data architecture — the second domain in the BDAT stack, and the one most commonly underdeveloped. What data architecture is, why it is harder than it looks, and what Meridian’s data situation actually reveals about the limits of application-level thinking.
 
 ---
 

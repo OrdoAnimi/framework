@@ -10,7 +10,7 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 ## A
 
-**ADM (Architecture Development Method)** — TOGAF's cycle of phases for developing an enterprise architecture, from vision through to governance. *The method most organisations borrow from, ideally used selectively rather than run in full as ritual.*
+**ADM (Architecture Development Method)** — TOGAF’s cycle of phases for developing an enterprise architecture, from vision through to governance. *The method most organisations borrow from, ideally used selectively rather than run in full as ritual.*
 
 **Advisory function** — an architecture body that offers expert opinion others may take or leave, as opposed to a design authority that decides. *The distinction matters because an advisory body dressed in design-authority language produces governance theatre.*
 
@@ -24,11 +24,11 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 **Architecture governance** — the practice of ensuring that decisions made for the whole are honoured by the parts. *Makes good analysis stick; its instrument is the Architecture Review Board.*
 
-**Architecture principle** — an agreed commitment that guides architectural decisions (e.g. "cloud-first", "single patient identity"). *Rules with a why; transmitting the why is what makes them followed rather than evaded.*
+**Architecture principle** — an agreed commitment that guides architectural decisions (e.g. “cloud-first”, “single patient identity”). *Rules with a why; transmitting the why is what makes them followed rather than evaded.*
 
 **Architecture Review Board (ARB)** — the standing body that exercises architecture governance. *Works only with a clear threshold, real authority, and honesty about whether it decides or merely advises.*
 
-**Architecture roadmap** — the ordered sequence of changes that moves an estate from current to target state, with transition states. *Not a project plan; answers "what, in what order, and why", not "what tasks by when".*
+**Architecture roadmap** — the ordered sequence of changes that moves an estate from current to target state, with transition states. *Not a project plan; answers “what, in what order, and why”, not “what tasks by when”.*
 
 **Architecture Theatre** — governance that looks rigorous but produces nothing binding. *Recognisable by its inability to name a single decision it has prevented or reversed.*
 
@@ -54,11 +54,11 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 ## C
 
-**Capability** — a stable ability the organisation must have, independent of how or who delivers it (e.g. "manage patient records"). *The right unit of analysis because capabilities change slowly, outlasting reorganisations and process changes.*
+**Capability** — a stable ability the organisation must have, independent of how or who delivers it (e.g. “manage patient records”). *The right unit of analysis because capabilities change slowly, outlasting reorganisations and process changes.*
 
 **Capability map** — a structured picture of what an organisation does, organised into levels. *Read at board altitude (Level 1) or programme altitude (Level 3); becomes a decision tool when heat-mapped.*
 
-**COBIT** — the framework for governing an enterprise's use of IT. *Sits downstream of architecture; the control environment, often invoked at audit time.*
+**COBIT** — the framework for governing an enterprise’s use of IT. *Sits downstream of architecture; the control environment, often invoked at audit time.*
 
 **Component diagram** — a diagram of systems, their interfaces, and their dependencies. *Read for fragility (single points of failure, cycles) and, crucially, for what has been left out.*
 
@@ -74,7 +74,7 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 **Data owner** — the person accountable for whether a data entity is correct and trustworthy. *An unowned data entity is a problem nobody is fixing; ownership voids are where data quality dies.*
 
-**Decision authority / design authority** — a body that makes binding architectural decisions, as opposed to one that only advises. *"No" must mean no, or it is not a design authority.*
+**Decision authority / design authority** — a body that makes binding architectural decisions, as opposed to one that only advises. *“No” must mean no, or it is not a design authority.*
 
 **Decision latency** — the gap between when a decision could be made and when it is, and the cost of that gap. *Deferring a decision is itself a decision with a price, paid in money, risk, and forgone opportunity.*
 
@@ -102,7 +102,7 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 ## H
 
-**Heat map** — a capability map coloured to show health (red/amber/green) against importance and performance. *The colours name business-level symptoms, not technical causes; reading red as "replace the system" is the classic error.*
+**Heat map** — a capability map coloured to show health (red/amber/green) against importance and performance. *The colours name business-level symptoms, not technical causes; reading red as “replace the system” is the classic error.*
 
 **Horizon** — a time band on a roadmap, less precise the further out it goes. *Near horizons are concrete and costed; far horizons are directional and honestly vague.*
 
@@ -114,9 +114,9 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 ## I
 
-**Integration architecture** — the description of how applications connect: what data flows, by what mechanism, with what error handling. *The integration map reveals the estate's fragility, especially its point-to-point connections.*
+**Integration architecture** — the description of how applications connect: what data flows, by what mechanism, with what error handling. *The integration map reveals the estate’s fragility, especially its point-to-point connections.*
 
-**Intent gap** — the distance between what was intended and what was understood, as meaning is lost through organisational handoffs. *Dooher's central concept; closed by teaching the why, not just policing the what.*
+**Intent gap** — the distance between what was intended and what was understood, as meaning is lost through organisational handoffs. *Dooher’s central concept; closed by teaching the why, not just policing the what.*
 
 **ITIL** — the framework for IT service management — running what architecture builds. *Often the most consistently practised framework in an organisation, and rarely thought of as architecture.*
 
@@ -150,7 +150,7 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 **Refactor** — re-architect an application significantly to remove debt and fit the target. *The most expensive 6R disposition; reserved for strategic capabilities with no commercial alternative.*
 
-**Rehost (lift-and-shift)** — move an application to new infrastructure unchanged. *Fast and low-risk; carries the application's debt forward intact.*
+**Rehost (lift-and-shift)** — move an application to new infrastructure unchanged. *Fast and low-risk; carries the application’s debt forward intact.*
 
 **Repurchase** — replace an application with a different product, typically SaaS. *Right when the capability is a commodity the organisation has no reason to run itself.*
 
@@ -178,11 +178,11 @@ Every bold term from the book, defined. Each entry gives the **plain-English tra
 
 ## T
 
-**Target state** — the documented architecture as the organisation intends it to become. *Usually contested, because different stakeholders want different futures; the architect's job is to make the trade-offs explicit.*
+**Target state** — the documented architecture as the organisation intends it to become. *Usually contested, because different stakeholders want different futures; the architect’s job is to make the trade-offs explicit.*
 
 **Technical debt** — the accumulated cost of implementation shortcuts, living inside systems. *Distinct from architecture debt, which lives between systems and is harder to reverse.*
 
-**Technology architecture** — the infrastructure and platforms applications run on. *The foundation BDAT layer; Meridian's VMware crisis is a technology-architecture event with estate-wide consequences.*
+**Technology architecture** — the infrastructure and platforms applications run on. *The foundation BDAT layer; Meridian’s VMware crisis is a technology-architecture event with estate-wide consequences.*
 
 **TOGAF** — The Open Group Architecture Framework, the most widely used EA method framework. *Provides the ADM; most valuable used selectively as a thinking structure rather than performed in full.*
 

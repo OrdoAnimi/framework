@@ -1,4 +1,4 @@
-# Chapter 11: Alignment as a Defensive System
+# Chapter 11 — Alignment as a Defensive System
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

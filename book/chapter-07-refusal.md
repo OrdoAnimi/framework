@@ -1,4 +1,4 @@
-# Chapter 7: Refusal
+# Chapter 7 — Refusal
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

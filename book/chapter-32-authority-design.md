@@ -1,4 +1,4 @@
-# Chapter 32: Authority Design
+# Chapter 32 — Authority Design
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

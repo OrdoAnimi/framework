@@ -1,4 +1,4 @@
-# Chapter 15: Authority and the Burden of Convergence
+# Chapter 15 — Authority and the Burden of Convergence
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

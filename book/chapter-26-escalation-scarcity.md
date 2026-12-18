@@ -1,4 +1,4 @@
-# Chapter 26: Escalation Scarcity
+# Chapter 26 — Escalation Scarcity
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 
