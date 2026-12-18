@@ -1,4 +1,4 @@
-# Chapter 13: Wardley Mapping — Seeing What Moves
+# Chapter 13 — Wardley Mapping: Seeing What Moves
 
 ## Opening
 
@@ -16,7 +16,7 @@ You do not need to produce Wardley Maps to get value from this chapter. What you
 
 He borrowed from two places. From military strategy he took the idea that a map showing the terrain is more useful than a list of positions. From economics he took the observation that technologies — like products and services — follow a predictable pattern of evolution from novel and uncertain to well-understood and commodity. Combining those two observations produced Wardley Mapping.
 
-The approach was published openly, refined through years of practitioner use, and is now part of the UK Government Digital Service's strategy toolkit. It has no certification programme in the traditional sense, no standards body, and no official specification. It is a thinking tool, distributed freely, improved by a global community of practitioners.
+The approach was published openly, refined through years of practitioner use, and is now part of the UK Government Digital Service’s strategy toolkit. It has no certification programme in the traditional sense, no standards body, and no official specification. It is a thinking tool, distributed freely, improved by a global community of practitioners.
 
 That informality is deliberate and important. Wardley Mapping is not a framework in the sense that TOGAF or SABSA are frameworks. It is a practice — a way of seeing — and it is more useful the more honestly it is applied.
 
@@ -26,7 +26,7 @@ That informality is deliberate and important. Wardley Mapping is not a framework
 
 A Wardley Map is a two-dimensional chart. Understanding the two axes is all you need to start reading one.
 
-The **vertical axis** is the value chain — the chain of components that delivers value to the user at the top. The user's need sits at the top of the map. Everything below it is something that exists to serve that need. Components higher on the vertical axis are closer to the user and more visible to them. Components lower on the axis are further from the user — infrastructure, platforms, enabling capabilities that the user never sees directly but that everything else depends on.
+The **vertical axis** is the value chain — the chain of components that delivers value to the user at the top. The user’s need sits at the top of the map. Everything below it is something that exists to serve that need. Components higher on the vertical axis are closer to the user and more visible to them. Components lower on the axis are further from the user — infrastructure, platforms, enabling capabilities that the user never sees directly but that everything else depends on.
 
 The **horizontal axis** is evolution. It runs from left to right across four stages:
 
@@ -48,7 +48,7 @@ The vertical axis is where Wardley Mapping connects to the business architecture
 
 You build the value chain by starting with the user and asking: what does this person need? Then asking: what capabilities do we need in order to deliver that? Then asking: what does each of those capabilities depend on? You keep going until you reach the infrastructure layer — the components that everything else ultimately rests on.
 
-*Meridian's value chain for community nursing starts with the patient: the need to receive safe, coordinated care at home. To deliver that, the community nurse needs access to the patient's clinical record in the field. To provide that access, Meridian needs a mobile-capable clinical application. That application depends on the EPR. The EPR depends on the network infrastructure. The network infrastructure depends on the data centre. The data centre depends on the VMware estate. Every component in that chain is visible on a Wardley Map. When the VMware estate starts failing, the impact travels up the chain — all the way to the patient who does not receive the care that was planned because the nurse could not access the record.*
+*Meridian’s value chain for community nursing starts with the patient: the need to receive safe, coordinated care at home. To deliver that, the community nurse needs access to the patient’s clinical record in the field. To provide that access, Meridian needs a mobile-capable clinical application. That application depends on the EPR. The EPR depends on the network infrastructure. The network infrastructure depends on the data centre. The data centre depends on the VMware estate. Every component in that chain is visible on a Wardley Map. When the VMware estate starts failing, the impact travels up the chain — all the way to the patient who does not receive the care that was planned because the nurse could not access the record.*
 
 This is what Wardley Mapping does that impact assessments and risk registers often fail to do. It shows the dependency chain as a spatial object. The visual makes the consequences of a failure at any point immediately legible — you can trace the line from the broken component upward to the user and see exactly what stops working.
 
@@ -68,7 +68,7 @@ Once you have placed your components on the map — positioned by their value ch
 
 **Where is genuine differentiation possible?** Differentiation only comes from components in the genesis and custom-built stages — the left side of the map. Everything to the right is table stakes. Investing in differentiation on the right side of the map is waste. Investing in differentiation on the left side is strategy.
 
-> **Pull quote:** "A Wardley Map does not tell you what to do. It tells you where you are standing — and why some of the ground beneath you is shifting."
+> **Pull quote:** “A Wardley Map does not tell you what to do. It tells you where you are standing — and why some of the ground beneath you is shifting.”
 
 ---
 
@@ -88,9 +88,9 @@ Wardley Mapping sits alongside the other frameworks in Part 2 rather than replac
 
 **With capability maps:** A capability map from BIZBOK shows what the organisation can do. A Wardley Map shows the evolutionary position of the components that deliver those capabilities. Together they answer two questions: what can we do, and how exposed are we if the technology delivering it commoditises before we are ready?
 
-**With application portfolio work:** The application portfolio, covered in Chapter 21, catalogues the estate and assesses each application against its fitness for purpose. Wardley Mapping adds the evolutionary dimension — not just whether an application is fit today, but whether the approach it represents is viable in three years' time.
+**With application portfolio work:** The application portfolio, covered in Chapter 21, catalogues the estate and assesses each application against its fitness for purpose. Wardley Mapping adds the evolutionary dimension — not just whether an application is fit today, but whether the approach it represents is viable in three years’ time.
 
-*At Meridian, the EA uses a Wardley Map during the VMware exit programme to make a specific argument to the board. She places the VMware virtualisation layer on the horizontal axis — product territory, moving toward commodity. She places Meridian's cloud provider equivalents on the far right — commodity already. She places the EPR systems higher on the value chain — closer to the user — and shows their dependency on the virtualisation layer. The argument she makes is not about cost, though cost follows from it. The argument is about position: Meridian is paying product-era prices for commodity-era capabilities, and that money should move to the EPR consolidation problem, which is where genuine differentiation in patient care is still possible. The board approves the reallocation. The Wardley Map did not make that decision — but it made the decision possible in a twenty-minute conversation.*
+*At Meridian, the EA uses a Wardley Map during the VMware exit programme to make a specific argument to the board. She places the VMware virtualisation layer on the horizontal axis — product territory, moving toward commodity. She places Meridian’s cloud provider equivalents on the far right — commodity already. She places the EPR systems higher on the value chain — closer to the user — and shows their dependency on the virtualisation layer. The argument she makes is not about cost, though cost follows from it. The argument is about position: Meridian is paying product-era prices for commodity-era capabilities, and that money should move to the EPR consolidation problem, which is where genuine differentiation in patient care is still possible. The board approves the reallocation. The Wardley Map did not make that decision — but it made the decision possible in a twenty-minute conversation.*
 
 ---
 
@@ -102,7 +102,7 @@ Start with the vertical axis. Find the user at the top. Trace downward to unders
 
 Move to the horizontal axis. Anything on the far left — genesis territory — is where uncertainty and potential differentiation sit. Anything on the far right — commodity territory — is where the answer to build-vs-buy is always buy.
 
-Look for inconsistencies: a commodity being treated as a product, or an early-stage component being managed as if it were stable. Those are usually where the organisation's real problems sit.
+Look for inconsistencies: a commodity being treated as a product, or an early-stage component being managed as if it were stable. Those are usually where the organisation’s real problems sit.
 
 Then ask the question the map is designed to generate: given where everything sits, what should we be doing differently?
 
@@ -110,11 +110,11 @@ Then ask the question the map is designed to generate: given where everything si
 
 ## Translator Panel
 
-> **Practitioners say:** "Wardley Mapping is a situational awareness tool that maps components of value delivery against their evolutionary stage, from genesis through commodity, to enable strategic positioning."
+> **Practitioners say:** “Wardley Mapping is a situational awareness tool that maps components of value delivery against their evolutionary stage, from genesis through commodity, to enable strategic positioning.”
 >
 > **What that means:** A Wardley Map is a diagram that shows what your organisation depends on to deliver value, and how mature each of those dependencies is. Mature dependencies should be bought, not built. Immature ones are where genuine differentiation is possible. The map shows you which is which.
 
-> **Practitioners say:** "Evolution describes the movement of components from novel and uncertain activities through increasing understanding toward commodity and utility."
+> **Practitioners say:** “Evolution describes the movement of components from novel and uncertain activities through increasing understanding toward commodity and utility.”
 >
 > **What that means:** Technology matures over time. What starts as experimental becomes custom-built, then becomes a product you can buy off the shelf, then becomes a commodity like electricity that you simply consume without thinking. Wardley Mapping puts your components on that journey and asks: are you treating them appropriately for where they actually are?
 
@@ -130,7 +130,7 @@ Wardley Mapping adds the dimension that other frameworks leave out: time and dir
 
 ## Further Reading
 
-- **Simon Wardley — Wardley Maps** (medium.com/@swardley or learnwardleymapping.com): Wardley published the full approach openly and the online version is the most current. Start with the "Finding a path" series. Free and comprehensive.
+- **Simon Wardley — Wardley Maps** (medium.com/@swardley or learnwardleymapping.com): Wardley published the full approach openly and the online version is the most current. Start with the “Finding a path” series. Free and comprehensive.
 - **UK Government Digital Service — Technology Code of Practice** (gov.uk): The GDS applies Wardley Mapping in government technology strategy. Their published guidance shows how the tool is used in practice at scale in a public sector context — directly relevant to anyone working in or with government.
 - **Ben Mosior — Wardley Mapping for Product Teams**: A practitioner-focused introduction that grounds the approach in delivery team contexts rather than executive strategy. Useful if you want to see how the tool applies below the leadership layer.
 - **Chris Daniel and Ben Mosior — Wardley Mapping, The Knowledge** (learnwardleymapping.com): A structured guide to building maps from scratch. The right next step once you have read this chapter and want to start producing rather than just reading.

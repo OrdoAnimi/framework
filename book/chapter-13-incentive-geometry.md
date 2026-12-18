@@ -1,4 +1,4 @@
-# Chapter 13: Incentive Geometry
+# Chapter 13 — Incentive Geometry
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

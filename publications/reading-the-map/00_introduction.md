@@ -1,9 +1,6 @@
 READING THE MAP
 A Guide to Enterprise Architecture for Everyone in IT
 
-A note on this draft
-This is Part 1 of the manuscript for Reading the Map. It contains the Introduction and the three chapters of Part 1 — What is Enterprise Architecture. Translator panels appear throughout, showing the official definition on the left and the plain English translation on the right. Read it as a reader, not as an editor. Mark what sounds wrong. Mark what sounds right. The writing will find its final shape in your response.
-
 # Introduction
 ## This book is for you
 

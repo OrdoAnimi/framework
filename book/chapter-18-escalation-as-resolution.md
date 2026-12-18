@@ -1,4 +1,4 @@
-# Chapter 18: Escalation as Resolution
+# Chapter 18 — Escalation as Resolution
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

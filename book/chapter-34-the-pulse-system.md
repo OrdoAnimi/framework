@@ -1,4 +1,4 @@
-# Chapter 34: The Pulse System
+# Chapter 34 — The Pulse System
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

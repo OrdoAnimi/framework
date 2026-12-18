@@ -1,4 +1,4 @@
-# Chapter 43: The Full Translation Table
+# Chapter 43 — The Full Translation Table
 
 *Part 5 · The Language Map*
 
@@ -16,12 +16,12 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 
 | EA language | Delivery language | Business language |
 |---|---|---|
-| **Architecture Vision** | the brief / what we're building and why | what this is for and what success looks like |
-| **Target state** | where we're heading / the end goal | what the organisation will be able to do when we're done |
-| **Baseline / current state** | what we've got now / as-is | where we are today, honestly |
+| **Architecture Vision** | the brief / what we’re building and why | what this is for and what success looks like |
+| **Target state** | where we’re heading / the end goal | what the organisation will be able to do when we’re done |
+| **Baseline / current state** | what we’ve got now / as-is | where we are today, honestly |
 | **Capability** | what the system needs to do | something the organisation must be able to do |
 | **Strategic fit** | does it match the direction | does this help us do what we said matters |
-| **Architecture principle** | the rule / the standard we follow | the commitments we've agreed to guide decisions |
+| **Architecture principle** | the rule / the standard we follow | the commitments we’ve agreed to guide decisions |
 
 ---
 
@@ -36,7 +36,7 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 | **Integration complexity** | how tangled the connections are | how risky it is to change anything without breaking something |
 | **Rationalisation** | cleaning up / consolidating systems | reducing duplication to cut cost and risk |
 | **Master data** | the source of truth | the one trustworthy version of key information |
-| **Data owner** | who's responsible for the data | the person accountable for whether the information is right |
+| **Data owner** | who’s responsible for the data | the person accountable for whether the information is right |
 
 ---
 
@@ -48,7 +48,7 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 | **Solution Building Block (SBB)** | the actual tool / the product | the specific thing we buy or build to meet the need |
 | **6R disposition** | what we do with each app | keep, move, replace, rebuild, or retire each system |
 | **Rehost / lift-and-shift** | move it as-is | relocate it without changing it |
-| **Refactor / re-architect** | rebuild it properly | invest to rework it so it fits where we're going |
+| **Refactor / re-architect** | rebuild it properly | invest to rework it so it fits where we’re going |
 | **Decommission / retire** | switch it off | stop running and paying for it |
 | **Transition state / transition architecture** | the in-between state / interim setup | a safe stopping point partway through the change |
 | **Decision latency** | how long it takes us to decide | the cost of putting off a decision |
@@ -59,10 +59,10 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 
 | EA language | Delivery language | Business language |
 |---|---|---|
-| **Architecture roadmap** | the plan / the phasing | the order we'll do things and why |
+| **Architecture roadmap** | the plan / the phasing | the order we’ll do things and why |
 | **Wave / horizon** | phase / release train | a stage of the journey |
-| **Dependency** | what's blocking what | what has to happen before something else can |
-| **Gap analysis** | what's missing / the delta | the work between where we are and where we want to be |
+| **Dependency** | what’s blocking what | what has to happen before something else can |
+| **Gap analysis** | what’s missing / the delta | the work between where we are and where we want to be |
 | **Architecture Review Board (ARB)** | the review / the gate | the group that checks big decisions fit the whole |
 | **Architecture governance** | sign-off / the process | making sure agreed decisions are actually followed |
 | **Design authority** | who gets the final say | the body that can say yes or no and mean it |
@@ -80,7 +80,7 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 | **Application architecture** | the app side / the systems | what software we have and how it fits together |
 | **Technology architecture** | the infra / the platform | the kit and platforms everything runs on |
 | **Capability map** | the capability model | a picture of everything the organisation must be able to do |
-| **Heat map** | the RAG status | a colour-coded view of what's healthy and what's at risk |
+| **Heat map** | the RAG status | a colour-coded view of what’s healthy and what’s at risk |
 
 ---
 
@@ -94,7 +94,7 @@ The terms are grouped by theme. Within each group they are ordered roughly as th
 | **API-first** | proper interfaces / contracts | stable, documented ways for systems to talk |
 | **ArchiMate** | the architecture diagram | the standard picture linking business, apps, and infrastructure |
 | **Sequence diagram** | the flow / the call sequence | a step-by-step picture of what happens, in order |
-| **Wardley map** | the evolution map | a picture of what's worth building versus buying |
+| **Wardley map** | the evolution map | a picture of what’s worth building versus buying |
 
 ---
 
@@ -108,7 +108,7 @@ The table is a working instrument, and there are three ways to use it.
 
 **To diagnose a miscommunication**, when a conversation is going badly and people seem to be talking past each other, the table often reveals that two people are using different columns for the same row — the architect in the EA column, the clinician hearing it as if it were the business column, neither realising they share a meaning. Naming the row they are both circling around is frequently what unblocks the conversation.
 
-A caution: translation loses something. The business-language version of "architecture debt" is easier to grasp and slightly less precise than the EA term. That trade is usually worth it — a slightly-less-precise idea that the audience can act on beats a perfectly-precise one they cannot. But when precision genuinely matters for the decision, say so, and spend the time to bring the audience up to the precise term rather than deciding on the approximate one. The table is a bridge, not a replacement for the precise vocabulary where precision is load-bearing.
+A caution: translation loses something. The business-language version of “architecture debt” is easier to grasp and slightly less precise than the EA term. That trade is usually worth it — a slightly-less-precise idea that the audience can act on beats a perfectly-precise one they cannot. But when precision genuinely matters for the decision, say so, and spend the time to bring the audience up to the precise term rather than deciding on the approximate one. The table is a bridge, not a replacement for the precise vocabulary where precision is load-bearing.
 
 ---
 
@@ -123,5 +123,5 @@ This chapter is a reference instrument: a three-column table mapping each archit
 ## Further Reading
 
 - **Appendix A — Full Glossary** (this book): The companion to this table — every bold term defined with its official source, plain-English translation, and a one-line note on when it matters.
-- **Appendix B — Framework Comparison Table** (this book): Where the framework names in this table are placed in context, so a term like "ArchiMate" or "Wardley map" connects to the framework it comes from.
+- **Appendix B — Framework Comparison Table** (this book): Where the framework names in this table are placed in context, so a term like “ArchiMate” or “Wardley map” connects to the framework it comes from.
 - **The Open Group — TOGAF Standard, definitions section** (opengroup.org): The authoritative source for the formal EA-column definitions, useful when a translation needs to be checked against the precise original meaning.

@@ -1,4 +1,4 @@
-# Chapter 19: Guardrails and Executable Constraint
+# Chapter 19 — Guardrails and Executable Constraint
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

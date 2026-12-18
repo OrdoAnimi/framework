@@ -18,13 +18,13 @@ The problem was not that the technology was bad. The problem was that nobody had
 
 In 1987, John Zachman, working at IBM, published a paper in the IBM Systems Journal titled A Framework for Information Systems Architecture. It was not a methodology. It was not a process. It was a classification system — a way of organising the different descriptions of an enterprise so that nothing was missed and nothing was confused with something else.
 
-Zachman observed that complex objects — aeroplanes, buildings, industrial machines — required multiple different kinds of descriptions to be understood fully. An architect's drawing of a building is not the same as an electrical engineer's schematic. Both describe the same building. Neither one is complete by itself. Both are necessary. And neither one substitutes for the other.
+Zachman observed that complex objects — aeroplanes, buildings, industrial machines — required multiple different kinds of descriptions to be understood fully. An architect’s drawing of a building is not the same as an electrical engineer’s schematic. Both describe the same building. Neither one is complete by itself. Both are necessary. And neither one substitutes for the other.
 
-He applied the same logic to information systems. A complete description of an enterprise required multiple perspectives — the owner's perspective, the designer's perspective, the builder's perspective, the user's perspective. And it required multiple interrogatives — what the system does, how it does it, where it runs, who operates it, when things happen, and why they exist.
+He applied the same logic to information systems. A complete description of an enterprise required multiple perspectives — the owner’s perspective, the designer’s perspective, the builder’s perspective, the user’s perspective. And it required multiple interrogatives — what the system does, how it does it, where it runs, who operates it, when things happen, and why they exist.
 
 The result was a six-by-six matrix. Six rows representing six perspectives on the enterprise. Six columns representing six interrogatives. Thirty-six cells, each representing a distinct type of architecture description.
 
-Zachman's paper did not immediately change the industry. It planted a seed. It gave the emerging discipline of enterprise architecture a structural foundation that said: describing a complex organisation requires multiple types of description, and confusing one type with another is the source of much avoidable complexity.
+Zachman’s paper did not immediately change the industry. It planted a seed. It gave the emerging discipline of enterprise architecture a structural foundation that said: describing a complex organisation requires multiple types of description, and confusing one type with another is the source of much avoidable complexity.
 
 That insight is still true. Thirty-nine years later, most architecture problems can be traced back to someone treating one type of description as if it were another. Treating a technical blueprint as if it were a business strategy. Treating a system diagram as if it were an application portfolio. Treating a governance model as if it were a delivery plan.
 
@@ -48,7 +48,7 @@ The 2000s saw enterprise architecture become a commercial proposition. The major
 
 The era produced genuine progress. The profession developed shared language. Modelling standards emerged. The Open Group published ArchiMate, a visual notation standard that gave architects a common way to draw enterprise architecture diagrams. Tools were built. Methods were refined.
 
-It also produced something less useful. As EA became a profession with certifications and career paths, it accumulated the behaviours of any professionalising discipline. Credentials became a filter. Jargon became a signal of belonging. Governance processes were sometimes designed more to demonstrate the function's value than to produce decisions that helped organisations move. The frameworks themselves grew dense and self-referential.
+It also produced something less useful. As EA became a profession with certifications and career paths, it accumulated the behaviours of any professionalising discipline. Credentials became a filter. Jargon became a signal of belonging. Governance processes were sometimes designed more to demonstrate the function’s value than to produce decisions that helped organisations move. The frameworks themselves grew dense and self-referential.
 
 A pattern appeared in research and in practice. EA functions that focused on documentation, compliance, and process often struggled to demonstrate business impact. EA functions that stayed close to real decisions, real programmes, and real business problems tended to produce outcomes their organisations valued.
 
@@ -58,7 +58,7 @@ By the 2010s, the profession had matured enough to ask itself hard questions. Re
 
 Serious practitioners began to name the failure modes. Architecture Theatre was the term that emerged for governance processes that looked rigorous but did not produce binding decisions. Decision latency — the gap between when a question became visible and when it was answered — was identified as a primary cause of organisational dysfunction that architecture was supposed to address but sometimes made worse.
 
-Thinkers like Niek de Visscher argued that EA had drifted toward control and away from connection. The discipline at its best, he argued, connected strategy to execution, ambition to reality, today's decisions to tomorrow's outcomes. Where it went wrong, it substituted documentation for those connections.
+Thinkers like Niek de Visscher argued that EA had drifted toward control and away from connection. The discipline at its best, he argued, connected strategy to execution, ambition to reality, today’s decisions to tomorrow’s outcomes. Where it went wrong, it substituted documentation for those connections.
 
 Vince Dooher made the argument that architecture was a teaching profession in disguise. The intent gap — the distance between what an architect intended and what an organisation understood — was the primary cause of architecture failure. Closing it required education, not better diagrams.
 
@@ -77,8 +77,8 @@ The profession is still working through these challenges. The frameworks are mor
 ## The timeline in brief
 
 - **1987 — Zachman.** John Zachman publishes the first enterprise architecture framework: a classification system, not a method. The profession gets its taxonomy.
-- **1995 — TOGAF.** The Open Group adapts the US Department of Defense's TAFIM into a general-purpose method. The ADM gives the profession a repeatable process for developing architecture.
-- **The 2000s — the consulting boom.** EA becomes a commercial discipline. FEAF, DODAF, MODAF, SABSA, BIZBOK, and SAP's framework are published, and The Open Group releases the ArchiMate notation. Shared language arrives — and so do the jargon, the credentialism, and governance designed to look rigorous rather than to decide.
+- **1995 — TOGAF.** The Open Group adapts the US Department of Defense’s TAFIM into a general-purpose method. The ADM gives the profession a repeatable process for developing architecture.
+- **The 2000s — the consulting boom.** EA becomes a commercial discipline. FEAF, DODAF, MODAF, SABSA, BIZBOK, and SAP’s framework are published, and The Open Group releases the ArchiMate notation. Shared language arrives — and so do the jargon, the credentialism, and governance designed to look rigorous rather than to decide.
 - **The 2010s — the maturity question.** Research shows mixed results. Practitioners name the failure modes — Architecture Theatre, decision latency — and thinkers like de Visscher (connection over control) and Dooher (the intent gap) call for a more honest, decision-focused practice.
 - **The 2020s — acceleration and disruption.** Cloud, agile, and AI compress the cycles EA was built around. TOGAF 10 arrives in 2022, and Davis argues that AI is a first-class element the People-Process-Technology model can no longer treat as just another tool.
 
@@ -88,11 +88,11 @@ The pattern across four decades is consistent. Each milestone added a way of *de
 
 ## Translator Panel
 
-> **The official history says:** "Enterprise architecture began with Zachman in 1987 and matured through TOGAF into a rigorous profession."
+> **The official history says:** “Enterprise architecture began with Zachman in 1987 and matured through TOGAF into a rigorous profession.”
 >
-> **What that means:** That is the framework-first telling. The honest version starts with a problem — scale outrunning anyone's picture of the whole — that each framework was invented to address. Knowing the problem a framework answered tells you when it helps and when it is ceremony.
+> **What that means:** That is the framework-first telling. The honest version starts with a problem — scale outrunning anyone’s picture of the whole — that each framework was invented to address. Knowing the problem a framework answered tells you when it helps and when it is ceremony.
 
-> **People say:** "We're a TOGAF shop" (or a Zachman shop, or an ArchiMate shop).
+> **People say:** “We’re a TOGAF shop” (or a Zachman shop, or an ArchiMate shop).
 >
 > **What that means:** Usually it signals which vocabulary the organisation has borrowed, not that it runs the framework in full. The history explains why: each framework was layered onto the last, so most organisations carry a mix — named or not — rather than a single pure method.
 
@@ -100,7 +100,7 @@ The pattern across four decades is consistent. Each milestone added a way of *de
 
 ## The Key Idea
 
-The history of enterprise architecture is best read not as a parade of frameworks but as a sequence of responses to one recurring problem: technological scale outrunning any single person's picture of the whole. Zachman gave the profession a way to classify descriptions; TOGAF gave it a method; the 2000s gave it domain frameworks, a notation, and a commercial industry; the 2010s gave it an honest reckoning with its own failure modes; and the 2020s are testing all of it against cloud, agile, and AI. The through-line is that every advance was valuable when it stayed close to real decisions and became ceremony when it drifted away from them — which is exactly the tension, between the map and the territory, that the rest of this book is about.
+The history of enterprise architecture is best read not as a parade of frameworks but as a sequence of responses to one recurring problem: technological scale outrunning any single person’s picture of the whole. Zachman gave the profession a way to classify descriptions; TOGAF gave it a method; the 2000s gave it domain frameworks, a notation, and a commercial industry; the 2010s gave it an honest reckoning with its own failure modes; and the 2020s are testing all of it against cloud, agile, and AI. The through-line is that every advance was valuable when it stayed close to real decisions and became ceremony when it drifted away from them — which is exactly the tension, between the map and the territory, that the rest of this book is about.
 
 **Next:** Chapter 2 turns from where EA came from to what it is actually *for* — the small number of real problems that justify the whole discipline.
 
@@ -108,6 +108,6 @@ The history of enterprise architecture is best read not as a parade of framework
 
 ## Further Reading
 
-- **John Zachman — "A Framework for Information Systems Architecture"** (IBM Systems Journal, 1987): The founding paper, and still the clearest statement of why multiple kinds of description are necessary. Short and readable.
-- **The Open Group — TOGAF Standard, introduction and history** (opengroup.org): The official account of TOGAF's lineage from TAFIM — useful for seeing how the method was meant to be used before it accreted ceremony.
-- **Svyatoslav Kotusev — The Practice of Enterprise Architecture** (SK Publishing, 2018): A critical, research-based history that is honest about the gap between the official story and what organisations actually did — the scholarly companion to this chapter's "honest version".
+- **John Zachman — “A Framework for Information Systems Architecture”** (IBM Systems Journal, 1987): The founding paper, and still the clearest statement of why multiple kinds of description are necessary. Short and readable.
+- **The Open Group — TOGAF Standard, introduction and history** (opengroup.org): The official account of TOGAF’s lineage from TAFIM — useful for seeing how the method was meant to be used before it accreted ceremony.
+- **Svyatoslav Kotusev — The Practice of Enterprise Architecture** (SK Publishing, 2018): A critical, research-based history that is honest about the gap between the official story and what organisations actually did — the scholarly companion to this chapter’s “honest version”.

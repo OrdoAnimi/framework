@@ -1,4 +1,4 @@
-# Chapter 10: The Line
+# Chapter 10 — The Line
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

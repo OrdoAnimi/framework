@@ -4,7 +4,7 @@
 
 ---
 
-TOGAF's Architecture Development Method on one page. For each phase: the question it answers, its primary artefact, a plain-English summary, when to apply it, and — equally important — when to skip it. The ADM is most useful as a *thinking structure*, applied selectively; this reference is built to support that selective use rather than a ceremonial run through every phase.
+TOGAF’s Architecture Development Method on one page. For each phase: the question it answers, its primary artefact, a plain-English summary, when to apply it, and — equally important — when to skip it. The ADM is most useful as a *thinking structure*, applied selectively; this reference is built to support that selective use rather than a ceremonial run through every phase.
 
 ---
 
@@ -27,7 +27,7 @@ TOGAF's Architecture Development Method on one page. For each phase: the questio
 
 ## When to Apply, When to Skip
 
-The ADM's reputation for heaviness comes from running every phase in full regardless of need. The skill is selective application. For each phase:
+The ADM’s reputation for heaviness comes from running every phase in full regardless of need. The skill is selective application. For each phase:
 
 **Preliminary** — *Apply* when establishing or resetting an architecture function (no agreed principles or governance exist). *Skip* when these are already in place and unchanged; do not re-litigate them for every piece of work.
 
@@ -55,10 +55,10 @@ Three disciplines keep the ADM an instrument rather than a ritual (Chapter 54).
 
 **Take the phases in the order that helps, not always the alphabet.** The ADM is drawn as a cycle, but real work often loops, skips, and revisits. The lettered order is a default, not a law. If a technology constraint (D) shapes the business options (B), let it.
 
-**Stop when the question is answered.** The pull of the map (Chapter 54) is toward completeness — finishing every phase, populating every artefact. Resist it. The ADM has done its job when the decisions it exists to support can be made well, regardless of how many phases remain formally "incomplete".
+**Stop when the question is answered.** The pull of the map (Chapter 54) is toward completeness — finishing every phase, populating every artefact. Resist it. The ADM has done its job when the decisions it exists to support can be made well, regardless of how many phases remain formally “incomplete”.
 
 ---
 
 ## The One-Line Version
 
-The ADM, stripped to its essence, is a sound sequence of questions: *What is this for? What does the business need? What data and systems support it? What does it run on? How do we get there? In what order? Is delivery honouring it? What happens when things change?* You can carry those eight questions into any architecture conversation without the framework's apparatus, and asking them in roughly that order is most of the value the ADM provides.
+The ADM, stripped to its essence, is a sound sequence of questions: *What is this for? What does the business need? What data and systems support it? What does it run on? How do we get there? In what order? Is delivery honouring it? What happens when things change?* You can carry those eight questions into any architecture conversation without the framework’s apparatus, and asking them in roughly that order is most of the value the ADM provides.

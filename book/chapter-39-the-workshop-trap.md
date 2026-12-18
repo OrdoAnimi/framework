@@ -1,4 +1,4 @@
-# Chapter 39: The Workshop Trap
+# Chapter 39 — The Workshop Trap
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

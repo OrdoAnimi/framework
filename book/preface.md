@@ -1,5 +1,4 @@
-# Preface: Preface
-
+# Preface
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 
 ---

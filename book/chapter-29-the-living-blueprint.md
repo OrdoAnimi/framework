@@ -1,4 +1,4 @@
-# Chapter 29: The Living Blueprint
+# Chapter 29 — The Living Blueprint
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

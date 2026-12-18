@@ -21,17 +21,17 @@ as one continuous work.
 | `appendix_a_*.md` … `appendix_f_*.md` | Appendices A–F (Markdown). |
 | `README.md` | This file. |
 
-Chapters 00–20 live in the repository's existing `/reading-the-map/` folder and are
+Chapters 00–20 live in the repository’s existing `/reading-the-map/` folder and are
 **not** duplicated here. The reader links to them at `/reading-the-map/NN_*.md`.
 
 ---
 
 ## How the reader works
 
-`index.html` is a single self-contained page styled to match the site's design system
+`index.html` is a single self-contained page styled to match the site’s design system
 (same fonts, colour tokens, ecosystem strip, nav, and footer as the
 `generate_pages.py` template). It holds a manifest of all 60 entries (Introduction +
-54 chapters + 6 appendices). When a chapter is opened it fetches that chapter's `.md`
+54 chapters + 6 appendices). When a chapter is opened it fetches that chapter’s `.md`
 file and renders it client-side with `marked.js` — exactly the pattern the existing
 publication reader pages use.
 
@@ -53,7 +53,7 @@ pushed. Deep links work: `…/publications/reading-the-map/#27` opens Chapter 27
 - **`tools/sync_nav.py`** syncs the canonical nav/footer across site HTML pages. The
   book reader uses a bespoke two-column layout with its own nav markup. Before running
   `sync_nav.py --check` in CI, confirm whether it should treat `reading-the-map/index.html`
-  as a standard page; if it rewrites the reader's nav, add this file to the script's
+  as a standard page; if it rewrites the reader’s nav, add this file to the script’s
   skip list (the reader already includes the canonical ecosystem strip, brand nav, and
   footer, so it is visually consistent either way).
 

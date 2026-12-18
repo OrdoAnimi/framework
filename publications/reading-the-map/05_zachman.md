@@ -1,4 +1,4 @@
-# Chapter 5: Zachman — The Classification System
+# Chapter 5 — Zachman: The Classification System
 
 *Part 2 · The Frameworks Explained*
 
@@ -36,7 +36,7 @@ The columns represent the six interrogatives. Six questions that any complete de
 - **When** (timing) — the events and cycles.
 - **Why** (motivation) — the goals and rules that drive it.
 
-Every cell in the grid is the intersection of one row and one column. The cell at Row 3, Column 1 is the architect's view of what data exists. The cell at Row 2, Column 6 is the business manager's view of why the organisation exists. The cell at Row 5, Column 2 is the technician's view of how something actually runs.
+Every cell in the grid is the intersection of one row and one column. The cell at Row 3, Column 1 is the architect’s view of what data exists. The cell at Row 2, Column 6 is the business manager’s view of why the organisation exists. The cell at Row 5, Column 2 is the technician’s view of how something actually runs.
 
 None of these cells is more important than the others. None of them is the whole picture. All thirty-six together add up to a complete description of an enterprise. That is the Zachman Framework. Not a process. Not a methodology. A classification system that tells you where every type of description belongs.
 
@@ -48,7 +48,7 @@ Think about a commercial aeroplane. To build one you need many different types o
 
 Each of these is a complete and accurate description of the same aeroplane. None of them substitutes for another. The aerodynamic model does not tell you how to service the landing gear. The interior layout does not tell you how the engines work. They are different descriptions of the same object, each complete for its intended purpose, each belonging to a different cell in the grid.
 
-At Meridian, the patient record system is exactly like that aeroplane. The clinical director's description of it as a care delivery tool is accurate and complete for her purposes. The infrastructure engineer's description of it as a virtual machine on VMware is accurate and complete for his purposes. The data governance lead's description of it as a repository of personally identifiable health information is accurate and complete for her purposes. All three are right. All three belong in different cells of the Zachman grid. The problem is not that any description is wrong. The problem is that Meridian has never organised them so people can find the right one when they need it.
+At Meridian, the patient record system is exactly like that aeroplane. The clinical director’s description of it as a care delivery tool is accurate and complete for her purposes. The infrastructure engineer’s description of it as a virtual machine on VMware is accurate and complete for his purposes. The data governance lead’s description of it as a repository of personally identifiable health information is accurate and complete for her purposes. All three are right. All three belong in different cells of the Zachman grid. The problem is not that any description is wrong. The problem is that Meridian has never organised them so people can find the right one when they need it.
 
 ## Where you will encounter Zachman
 
@@ -56,13 +56,13 @@ Zachman is less commonly used as an active working tool than TOGAF or ArchiMate.
 
 You will encounter it most often in three situations.
 
-The first is in large government and defence organisations. Zachman's influence on FEAF and DODAF means its fingerprints are visible in government architecture frameworks globally. If you work in or with government IT you will see the row and column logic even when the Zachman name is not used.
+The first is in large government and defence organisations. Zachman’s influence on FEAF and DODAF means its fingerprints are visible in government architecture frameworks globally. If you work in or with government IT you will see the row and column logic even when the Zachman name is not used.
 
 The second is in academic and formal EA education. Zachman is a foundational framework in most enterprise architecture courses and certifications. Understanding it gives you the conceptual foundation that makes every other framework easier to learn. The ADM phases in TOGAF, the layers in ArchiMate, the domains in BDAT — all of them are easier to understand if you have first understood why classification matters.
 
 The third is in organisations doing serious architecture documentation. When an organisation wants to ensure they have captured every type of architecture description they need, the Zachman grid is the completeness check. If you can populate every cell you have missed nothing.
 
-Meridian's new enterprise architect uses the Zachman grid in her first month. Not to build a complete thirty-six cell model — that would take years. But to check completeness. She maps what documentation already exists at Meridian against the grid. Seven cells have reasonable content. Twenty-nine are empty. That tells her exactly where the gaps are before she starts planning. The grid did not tell her what to build. It told her what was missing.
+Meridian’s new enterprise architect uses the Zachman grid in her first month. Not to build a complete thirty-six cell model — that would take years. But to check completeness. She maps what documentation already exists at Meridian against the grid. Seven cells have reasonable content. Twenty-nine are empty. That tells her exactly where the gaps are before she starts planning. The grid did not tell her what to build. It told her what was missing.
 
 ## What Zachman does well and where its limits are
 
@@ -80,11 +80,11 @@ And it does not address how architectures are developed, governed, or changed ov
 
 ## Translator Panel
 
-> **Architects say:** "Let's check it against the Zachman grid."
+> **Architects say:** “Let’s check it against the Zachman grid.”
 >
 > **What that means:** They are using it as a completeness check — does every kind of description have a home? — not as a method to follow. That is the right use; trying to populate all thirty-six cells is almost never the right use.
 
-> **People say:** "We use the Zachman Framework."
+> **People say:** “We use the Zachman Framework.”
 >
 > **What that means:** Almost always they mean they use its *idea* — that different perspectives need different descriptions — as a reference, not that they maintain a full thirty-six-cell model. The idea is the valuable part; the exhaustive model rarely is.
 
@@ -92,7 +92,7 @@ And it does not address how architectures are developed, governed, or changed ov
 
 ## The Key Idea
 
-Zachman gave enterprise architecture its first taxonomy: a six-by-six grid that says a complete description of an enterprise needs six perspectives (from the executive's scope to the running enterprise) crossed with six interrogatives (what, how, where, who, when, why). Its enduring value is not as a method — it tells you nothing about how to do the work — but as a completeness check and a shared vocabulary that stops people confusing one kind of description for another. Used as a reference lens it is rigorous and clarifying; used as a thirty-six-cell modelling exercise it becomes the kind of ceremony that takes years and helps no one. Recognise the idea, borrow the discipline, and leave the full matrix on the shelf.
+Zachman gave enterprise architecture its first taxonomy: a six-by-six grid that says a complete description of an enterprise needs six perspectives (from the executive’s scope to the running enterprise) crossed with six interrogatives (what, how, where, who, when, why). Its enduring value is not as a method — it tells you nothing about how to do the work — but as a completeness check and a shared vocabulary that stops people confusing one kind of description for another. Used as a reference lens it is rigorous and clarifying; used as a thirty-six-cell modelling exercise it becomes the kind of ceremony that takes years and helps no one. Recognise the idea, borrow the discipline, and leave the full matrix on the shelf.
 
 **Next:** Chapter 6 turns to TOGAF — the framework that gave the profession not a classification but a method.
 
@@ -102,4 +102,4 @@ Zachman gave enterprise architecture its first taxonomy: a six-by-six grid that 
 
 - **John Zachman — the framework from its author** (zachman.com): The grid and the rationale for the rows and columns, stated more clearly than most secondary summaries.
 - **Roger Sessions — writing on Zachman as a taxonomy** (objectwatch.com): Helpful for understanding Zachman specifically as a classification scheme rather than a method — the distinction that makes it usable.
-- **Len Silverston & Paul Agnew — The Data Model Resource Book**: For the "What" column specifically — how the same data concept is expressed differently from the conceptual through logical to physical perspectives.
+- **Len Silverston & Paul Agnew — The Data Model Resource Book**: For the “What” column specifically — how the same data concept is expressed differently from the conceptual through logical to physical perspectives.

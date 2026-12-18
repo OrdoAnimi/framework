@@ -1,4 +1,4 @@
-# Chapter 36: The Decision Architecture Method
+# Chapter 36 — The Decision Architecture Method
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

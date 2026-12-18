@@ -1,4 +1,4 @@
-# Chapter 46: The Architecture Function Redesigned
+# Chapter 46 — The Architecture Function Redesigned
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

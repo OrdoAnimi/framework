@@ -1,4 +1,4 @@
-# Chapter 1: Where Architecture Truly Creates Value
+# Chapter 1 — Where Architecture Truly Creates Value
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

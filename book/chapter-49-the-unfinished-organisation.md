@@ -1,4 +1,4 @@
-# Chapter 49: The Unfinished Organisation
+# Chapter 49 — The Unfinished Organisation
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

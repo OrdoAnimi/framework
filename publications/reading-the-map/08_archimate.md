@@ -1,4 +1,4 @@
-# ArchiMate — The Visual Language
+# Chapter 8 — ArchiMate: The Visual Language
 
 *Part 2 · The Frameworks Explained*
 
@@ -36,11 +36,11 @@ The first ArchiMate diagram Meridian’s new EA shares with the clinical directo
 
 ## Translator Panel
 
-> **Architects say:** "Here's the ArchiMate view."
+> **Architects say:** “Here’s the ArchiMate view.”
 >
 > **What that means:** A layered picture linking business, application, and technology. Read one vertical thread at a time; you do not need to decode every element to follow the dependency that matters.
 
-> **Stakeholders say:** "This diagram is too complicated."
+> **Stakeholders say:** “This diagram is too complicated.”
 >
 > **What that means:** Usually the view is showing too much at once. Ask for the single trace from the capability you care about down to its infrastructure — that thread is readable even when the whole view is not.
 
@@ -48,7 +48,7 @@ The first ArchiMate diagram Meridian’s new EA shares with the clinical directo
 
 ## The Key Idea
 
-ArchiMate is the profession's standard notation — a visual language that links the business, application, and technology layers so a diagram can be read the same way by everyone. Its distinctive value is the vertical trace: following a business need down through the application that delivers it to the infrastructure it runs on, in a single picture. A reader does not need to memorise every element type; they need to know the lines carry specific meanings and to follow one thread at a time. Dense views are not a sign of rigour — they are usually a sign the author tried to show everything at once, and the cure is to narrow to the one trace the decision needs.
+ArchiMate is the profession’s standard notation — a visual language that links the business, application, and technology layers so a diagram can be read the same way by everyone. Its distinctive value is the vertical trace: following a business need down through the application that delivers it to the infrastructure it runs on, in a single picture. A reader does not need to memorise every element type; they need to know the lines carry specific meanings and to follow one thread at a time. Dense views are not a sign of rigour — they are usually a sign the author tried to show everything at once, and the cure is to narrow to the one trace the decision needs.
 
 **Next:** Chapter 9 turns to the government and defence frameworks — FEAF, DODAF, MODAF, and NAF — and why they exist.
 

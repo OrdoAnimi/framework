@@ -1,4 +1,4 @@
-# Chapter 36: How to Read a Sequence Diagram
+# Chapter 36 — How to Read a Sequence Diagram
 
 *Part 4 · Reading the Diagrams*
 
@@ -14,7 +14,7 @@ This chapter teaches the reading of a sequence diagram through a clinically char
 
 A sequence diagram has a small, consistent vocabulary, and once you have it the diagrams read almost like a script.
 
-**Participants** are listed across the top — the actors and systems involved in the interaction. A nurse, a mobile app, an authentication service, the EPR. Each participant has a **lifeline**, a vertical dashed line dropping down from it. The lifeline represents that participant's existence through time.
+**Participants** are listed across the top — the actors and systems involved in the interaction. A nurse, a mobile app, an authentication service, the EPR. Each participant has a **lifeline**, a vertical dashed line dropping down from it. The lifeline represents that participant’s existence through time.
 
 **Time flows downward.** This is the single most important convention. The top of the diagram is the start of the interaction; the bottom is the end. Anything higher happens before anything lower. Reading a sequence diagram is reading down the page as if it were a timeline.
 
@@ -39,7 +39,7 @@ Read down the page, this says: the nurse opens a record; the app authenticates a
 
 The first pass through any sequence diagram is the **happy path** — the interaction as it unfolds when everything works. Read top to bottom, narrate each message in plain language, and confirm the story makes sense. If you cannot narrate the happy path as a coherent sequence of events, either the diagram is wrong or you have misread a message direction.
 
-The happy path tells you what the interaction is *for* and what participants it requires. Reading Meridian's nurse-access happy path tells you immediately that accessing a record in the field requires the mobile app, an authentication service, and the EPR — three systems that all have to be available and reachable for a nurse to see a patient's record. That dependency is a fact about the world the diagram makes visible: a nurse in the field is depending on three systems and a network connection, not one.
+The happy path tells you what the interaction is *for* and what participants it requires. Reading Meridian’s nurse-access happy path tells you immediately that accessing a record in the field requires the mobile app, an authentication service, and the EPR — three systems that all have to be available and reachable for a nurse to see a patient’s record. That dependency is a fact about the world the diagram makes visible: a nurse in the field is depending on three systems and a network connection, not one.
 
 ---
 
@@ -47,7 +47,7 @@ The happy path tells you what the interaction is *for* and what participants it 
 
 The happy path is the easy half. The reading skill that matters — the one that makes sequence diagrams a safety instrument — is reading for **failure**: asking, at each message, *what happens if this step fails or is slow?*
 
-A well-drawn sequence diagram includes failure paths explicitly — alternative flows (often boxed and labelled "alt" or "opt") showing what happens when authentication fails, when the EPR times out, when the network drops. A poorly-drawn one shows only the happy path, and reading it for failure means mentally inserting the failures the diagram omitted.
+A well-drawn sequence diagram includes failure paths explicitly — alternative flows (often boxed and labelled “alt” or “opt”) showing what happens when authentication fails, when the EPR times out, when the network drops. A poorly-drawn one shows only the happy path, and reading it for failure means mentally inserting the failures the diagram omitted.
 
 The questions to ask at each message are concrete. *What if this call never returns?* (A hung request can freeze the whole interaction.) *What if it returns an error rather than the expected response?* (Is there a handler, or does the error propagate as a crash?) *What if it is slow rather than failed?* (Timeouts are often worse than clean failures, because the participant waits.) *What state is the system left in if the sequence stops here?* (A sequence interrupted halfway can leave data half-written.)
 
@@ -57,13 +57,13 @@ Each of these questions, asked at each step, turns the diagram into a risk asses
 
 ## Meridian: The Nurse in the Field
 
-*Meridian's sequence diagram for a community nurse accessing a patient record in the field is read by the EA not as documentation but as a clinical-safety instrument, and reading it for failure surfaces a risk that the happy path entirely concealed.*
+*Meridian’s sequence diagram for a community nurse accessing a patient record in the field is read by the EA not as documentation but as a clinical-safety instrument, and reading it for failure surfaces a risk that the happy path entirely concealed.*
 
 *The happy path is unremarkable: nurse opens record, app authenticates, app fetches record from EPR, record displays. Read top to bottom, it works.*
 
-*Reading for failure changes the picture. The EA asks the failure question at the authentication step: what happens if the auth service is unreachable — which, for a nurse in a rural area with poor mobile coverage, is not an edge case but a daily reality? The diagram, as originally drawn, had no answer; it showed only successful authentication. Tracing the actual system behaviour revealed that a failed authentication left the nurse with no record at all — a hard failure at the exact moment a clinician needs patient information, often in someone's home, often urgently.*
+*Reading for failure changes the picture. The EA asks the failure question at the authentication step: what happens if the auth service is unreachable — which, for a nurse in a rural area with poor mobile coverage, is not an edge case but a daily reality? The diagram, as originally drawn, had no answer; it showed only successful authentication. Tracing the actual system behaviour revealed that a failed authentication left the nurse with no record at all — a hard failure at the exact moment a clinician needs patient information, often in someone’s home, often urgently.*
 
-*The EA asks the failure question at the fetch step: what if the EPR is slow rather than down? The answer was worse than a clean failure. The app waited, with no timeout and no feedback, so the nurse saw a frozen screen with no indication of whether the record was coming or whether to give up and phone the surgery. A slow EPR produced a clinician staring at a spinner at a patient's bedside.*
+*The EA asks the failure question at the fetch step: what if the EPR is slow rather than down? The answer was worse than a clean failure. The app waited, with no timeout and no feedback, so the nurse saw a frozen screen with no indication of whether the record was coming or whether to give up and phone the surgery. A slow EPR produced a clinician staring at a spinner at a patient’s bedside.*
 
 *And the EA asks the state question: if the sequence is interrupted after authentication but before the record loads, what does the nurse have? The answer — a logged-in session with no data and no guidance — is the worst of both worlds.*
 
@@ -75,7 +75,7 @@ Each of these questions, asked at each step, turns the diagram into a risk asses
 
 Among all the diagram types, sequence diagrams are uniquely suited to surfacing integration and reliability risk, for a structural reason: they are the only common diagram that represents *time* and therefore *failure-in-time*.
 
-A component diagram can show that the mobile app depends on the auth service, but it cannot show what happens when that dependency is slow rather than absent, or what state things are in halfway through an interaction. A capability map cannot show interaction at all. The sequence diagram, by laying the interaction out along a time axis, makes every step a place where you can ask "and what if this fails here?" — and integration failures are almost always failures at a *specific step under specific conditions*, which is exactly what the sequence diagram is built to represent.
+A component diagram can show that the mobile app depends on the auth service, but it cannot show what happens when that dependency is slow rather than absent, or what state things are in halfway through an interaction. A capability map cannot show interaction at all. The sequence diagram, by laying the interaction out along a time axis, makes every step a place where you can ask “and what if this fails here?” — and integration failures are almost always failures at a *specific step under specific conditions*, which is exactly what the sequence diagram is built to represent.
 
 For a reader, this means: when the conversation is about whether an integration is safe, reliable, or clinically acceptable, the sequence diagram is the artefact to ask for. It is where the failure modes live, and reading it for failure is the most valuable diagram-reading skill in the book.
 
@@ -83,13 +83,13 @@ For a reader, this means: when the conversation is about whether an integration 
 
 ## Translator Panel
 
-> **Architects say:** "Let's walk the sequence diagram and check the failure paths at each step."
+> **Architects say:** “Let’s walk the sequence diagram and check the failure paths at each step.”
 >
-> **What that means:** They are doing the reading this chapter teaches — going message by message and asking what happens when each one fails, is slow, or returns an error. The phrase "failure paths" is the signal that they are reading for risk rather than just confirming the happy path.
+> **What that means:** They are doing the reading this chapter teaches — going message by message and asking what happens when each one fails, is slow, or returns an error. The phrase “failure paths” is the signal that they are reading for risk rather than just confirming the happy path.
 
-> **Delivery teams say:** "The sequence works — here's the diagram."
+> **Delivery teams say:** “The sequence works — here’s the diagram.”
 >
-> **What that means:** They have shown the happy path, which proves the interaction works when everything works. The literate response is to read it for failure: what does this diagram show happening when the auth service is unreachable or the EPR is slow? If the answer is "the diagram doesn't show that", the hardest and most important part of the design has not yet been done.
+> **What that means:** They have shown the happy path, which proves the interaction works when everything works. The literate response is to read it for failure: what does this diagram show happening when the auth service is unreachable or the EPR is slow? If the answer is “the diagram doesn’t show that”, the hardest and most important part of the design has not yet been done.
 
 ---
 

@@ -1,4 +1,4 @@
-# Chapter 9: Exit
+# Chapter 9 — Exit
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

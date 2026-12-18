@@ -1,4 +1,4 @@
-# Chapter 8: Staying
+# Chapter 8 — Staying
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

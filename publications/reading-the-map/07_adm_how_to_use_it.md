@@ -1,4 +1,4 @@
-# The ADM — How to Use It
+# Chapter 7 — The ADM: How to Use It
 
 *Part 2 · The Frameworks Explained*
 
@@ -46,7 +46,7 @@ At Meridian the Phase C exercise discovers 47 applications in active use. The IT
 
 Phase E produces options, not recommendations. This distinction is the most important one in the architect’s relationship with decision-makers.
 
-An architect who presents a single recommendation is making the decision on behalf of the CIO. That is the wrong role. The architect's job is to make the decision possible by structuring the options clearly enough that the person with accountability can choose with confidence.
+An architect who presents a single recommendation is making the decision on behalf of the CIO. That is the wrong role. The architect’s job is to make the decision possible by structuring the options clearly enough that the person with accountability can choose with confidence.
 
 Good Phase E options have three properties. Each option is genuinely different — not three versions of the same approach with different labels. Each option has explicit costs, timelines, and risks rather than general descriptions. And each option has a clear statement of what it is best suited for — which context makes this option the right choice.
 
@@ -74,11 +74,11 @@ Meridian’s Architecture Board meets fortnightly. Before each session the EA di
 
 ## Translator Panel
 
-> **TOGAF says:** "Move through the ADM phases, A to H."
+> **TOGAF says:** “Move through the ADM phases, A to H.”
 >
-> **What that means:** A sound sequence of questions, not a mandatory waterfall. Run the phases that improve the decision in front of you; lighten or skip the rest. The "minimum viable ADM" is usually the right starting point.
+> **What that means:** A sound sequence of questions, not a mandatory waterfall. Run the phases that improve the decision in front of you; lighten or skip the rest. The “minimum viable ADM” is usually the right starting point.
 
-> **Delivery teams say:** "The ADM will slow us down."
+> **Delivery teams say:** “The ADM will slow us down.”
 >
 > **What that means:** It will if it is performed as ceremony. Used selectively — a one-page vision, the baseline you genuinely cannot skip, a real roadmap — it speeds delivery by preventing the rework that comes from skipping the thinking.
 

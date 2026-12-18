@@ -1,4 +1,4 @@
-# Chapter 38: How to Read an ArchiMate View
+# Chapter 38 — How to Read an ArchiMate View
 
 *Part 4 · Reading the Diagrams*
 
@@ -14,11 +14,11 @@ This chapter teaches you to *read* an ArchiMate view without requiring you to *p
 
 ArchiMate organises the enterprise into three horizontal layers, conventionally stacked and often colour-coded.
 
-The **business layer** (traditionally yellow) is the top — what the organisation does in business terms. Business services, processes, roles, and functions live here. "Provide community nursing", "manage a referral", "the community nurse role".
+The **business layer** (traditionally yellow) is the top — what the organisation does in business terms. Business services, processes, roles, and functions live here. “Provide community nursing”, “manage a referral”, “the community nurse role”.
 
-The **application layer** (traditionally blue) is the middle — the software that supports the business. Application components, application services, and the data they use live here. "The EPR", "the patient-record service", "the scheduling application".
+The **application layer** (traditionally blue) is the middle — the software that supports the business. Application components, application services, and the data they use live here. “The EPR”, “the patient-record service”, “the scheduling application”.
 
-The **technology layer** (traditionally green) is the bottom — the infrastructure the applications run on. Nodes, devices, system software, networks. "The cloud platform", "the database server", "the network".
+The **technology layer** (traditionally green) is the bottom — the infrastructure the applications run on. Nodes, devices, system software, networks. “The cloud platform”, “the database server”, “the network”.
 
 The vertical relationship between the layers is the whole point. The business layer is *served by* the application layer, which is *served by* the technology layer. Reading vertically — top to bottom — traces a business need down to the infrastructure that ultimately fulfils it. This is what no other single diagram does, and it is why ArchiMate exists.
 
@@ -38,45 +38,45 @@ The **relationships** — the lines — carry as much meaning as the boxes, and 
 
 The signature ArchiMate reading move is the **vertical trace** — picking a business element and following the relationships down through the layers to see everything it depends on.
 
-This is enormously useful because it answers a question every other diagram answers only partially: *if this infrastructure fails, what business capability is affected?* — and its reverse: *this business capability matters; what does it actually depend on?* The vertical trace connects the boardroom's language (business capabilities) to the engine room's language (infrastructure) through the application layer that links them, and it does so visibly, in one picture.
+This is enormously useful because it answers a question every other diagram answers only partially: *if this infrastructure fails, what business capability is affected?* — and its reverse: *this business capability matters; what does it actually depend on?* The vertical trace connects the boardroom’s language (business capabilities) to the engine room’s language (infrastructure) through the application layer that links them, and it does so visibly, in one picture.
 
 Reading vertically also exposes **single points of failure that cross layers** — the database node at the bottom that, traced upward, turns out to support three application services that support five business processes. A risk invisible from inside any one layer becomes obvious when the layers are stacked and the lines are followed.
 
 ---
 
-## Meridian's Community Nursing View
+## Meridian’s Community Nursing View
 
-*Meridian's EA produces an ArchiMate view of the community nursing service specifically to give the leadership team something the capability map and component diagram could not: the whole vertical story on one page.*
+*Meridian’s EA produces an ArchiMate view of the community nursing service specifically to give the leadership team something the capability map and component diagram could not: the whole vertical story on one page.*
 
-*At the business layer sits the "community nursing" business service and the "manage patient caseload" business process, assigned to the "community nurse" role. This is the work, in business terms — what the service is for and who does it.*
+*At the business layer sits the “community nursing” business service and the “manage patient caseload” business process, assigned to the “community nurse” role. This is the work, in business terms — what the service is for and who does it.*
 
-*At the application layer, realisation relationships show what delivers the business process. And here the view tells an uncomfortable truth visibly: the "manage patient caseload" business process is realised partly by the EPR and partly by the community nursing caseload tool — the spreadsheet from Chapter 20. On the ArchiMate view, the spreadsheet appears as an application component with a realisation line up to a critical business process, which makes its status undeniable. The diagram refuses the polite fiction that "it's just a spreadsheet"; the line on the page says it realises a clinical business process, and therefore it is part of the architecture whether anyone likes it or not.*
+*At the application layer, realisation relationships show what delivers the business process. And here the view tells an uncomfortable truth visibly: the “manage patient caseload” business process is realised partly by the EPR and partly by the community nursing caseload tool — the spreadsheet from Chapter 20. On the ArchiMate view, the spreadsheet appears as an application component with a realisation line up to a critical business process, which makes its status undeniable. The diagram refuses the polite fiction that “it’s just a spreadsheet”; the line on the page says it realises a clinical business process, and therefore it is part of the architecture whether anyone likes it or not.*
 
-*At the technology layer, serving relationships show what the applications run on. The EPR traces down to the aging on-premises infrastructure (the VMware estate); the caseload tool traces down to a shared file server with no resilience. Reading vertically, the EA can stand in front of the board and trace one line from "community nursing service" at the top to "unsupported file server" at the bottom, and say: this clinical service depends, through a spreadsheet, on a single unresilient file server, and if that server fails, community nurses lose their caseloads. No other diagram makes that sentence available so directly. The capability map showed the service was at risk; the component diagram showed the dependencies; only the ArchiMate view shows the whole chain from business need to fragile infrastructure in a single trace.*
+*At the technology layer, serving relationships show what the applications run on. The EPR traces down to the aging on-premises infrastructure (the VMware estate); the caseload tool traces down to a shared file server with no resilience. Reading vertically, the EA can stand in front of the board and trace one line from “community nursing service” at the top to “unsupported file server” at the bottom, and say: this clinical service depends, through a spreadsheet, on a single unresilient file server, and if that server fails, community nurses lose their caseloads. No other diagram makes that sentence available so directly. The capability map showed the service was at risk; the component diagram showed the dependencies; only the ArchiMate view shows the whole chain from business need to fragile infrastructure in a single trace.*
 
-*The view also does the reverse trace usefully. Asked "if we decommission the file server, what breaks?", the EA follows the serving lines upward and arrives, two layers up, at a clinical business process. The cross-layer trace turns an apparently routine infrastructure decision into a visible clinical-risk decision.*
+*The view also does the reverse trace usefully. Asked “if we decommission the file server, what breaks?”, the EA follows the serving lines upward and arrives, two layers up, at a clinical business process. The cross-layer trace turns an apparently routine infrastructure decision into a visible clinical-risk decision.*
 
 ---
 
 ## Reading Without Drowning
 
-ArchiMate's reputation for being intimidating comes from views that try to show everything at once — dozens of elements, scores of relationships, every layer fully populated. These are genuinely hard to read, and the honest reader's response is not to pretend otherwise but to *narrow the question*.
+ArchiMate’s reputation for being intimidating comes from views that try to show everything at once — dozens of elements, scores of relationships, every layer fully populated. These are genuinely hard to read, and the honest reader’s response is not to pretend otherwise but to *narrow the question*.
 
 The skill is to read a complex ArchiMate view by tracing a *single thread* rather than absorbing the whole. Pick the business element you care about. Follow its lines down one layer at a time. Ignore everything not on that thread. A view with sixty elements becomes legible the moment you stop trying to see all sixty and start following one path through them. The architect who drew it can see the whole; the reader only needs the thread relevant to the decision at hand.
 
-If a view is so dense that even a single thread is hard to follow, that is legitimate feedback to give: "Could you show me just the trace from this capability down to its infrastructure?" A good architect can extract that thread, and the request demonstrates that you know what the view is for.
+If a view is so dense that even a single thread is hard to follow, that is legitimate feedback to give: “Could you show me just the trace from this capability down to its infrastructure?” A good architect can extract that thread, and the request demonstrates that you know what the view is for.
 
 ---
 
 ## Translator Panel
 
-> **Architects say:** "This ArchiMate view shows the business service realised by these applications, served by this infrastructure."
+> **Architects say:** “This ArchiMate view shows the business service realised by these applications, served by this infrastructure.”
 >
-> **What that means:** The diagram connects what the organisation does (top) to the software that does it (middle) to the kit it runs on (bottom), with the lines showing exactly how. "Realised by" and "served by" are specific relationship types — they mean the application fulfils the business service and the infrastructure supports the application. Following those lines is the whole skill.
+> **What that means:** The diagram connects what the organisation does (top) to the software that does it (middle) to the kit it runs on (bottom), with the lines showing exactly how. “Realised by” and “served by” are specific relationship types — they mean the application fulfils the business service and the infrastructure supports the application. Following those lines is the whole skill.
 
-> **Stakeholders say:** "This is too complicated, can someone just tell me what it means?"
+> **Stakeholders say:** “This is too complicated, can someone just tell me what it means?”
 >
-> **What that means:** Usually the view is showing too much at once. The right response is not to give up but to narrow it: ask for the single trace from the capability you care about down to its infrastructure. ArchiMate's value is the vertical thread, and one thread at a time is readable even when the whole view is not.
+> **What that means:** Usually the view is showing too much at once. The right response is not to give up but to narrow it: ask for the single trace from the capability you care about down to its infrastructure. ArchiMate’s value is the vertical thread, and one thread at a time is readable even when the whole view is not.
 
 ---
 

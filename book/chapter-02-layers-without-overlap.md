@@ -1,4 +1,4 @@
-# Chapter 2: Layers Without Overlap
+# Chapter 2 — Layers Without Overlap
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

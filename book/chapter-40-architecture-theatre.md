@@ -1,4 +1,4 @@
-# Chapter 40: Architecture Theatre
+# Chapter 40 — Architecture Theatre
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

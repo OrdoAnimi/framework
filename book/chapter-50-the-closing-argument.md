@@ -1,4 +1,4 @@
-# Chapter 50: The Closing Argument
+# Chapter 50 — The Closing Argument
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

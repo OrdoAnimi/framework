@@ -1,4 +1,4 @@
-# Chapter 3: The Decision Record
+# Chapter 3 — The Decision Record
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

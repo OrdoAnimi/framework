@@ -1,4 +1,4 @@
-# Chapter 20: Decision Latency
+# Chapter 20 — Decision Latency
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

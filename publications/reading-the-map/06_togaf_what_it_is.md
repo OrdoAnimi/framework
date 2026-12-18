@@ -1,4 +1,4 @@
-# TOGAF — What It Is and Where It Came From
+# Chapter 6 — TOGAF: What It Is and Where It Came From
 
 *Part 2 · The Frameworks Explained*
 
@@ -42,9 +42,9 @@ TOGAF was also designed for large stable organisations with long planning horizo
 
 TOGAF is designed to work alongside other frameworks rather than replace them.
 
-ArchiMate, covered in Chapter 8, is the visual notation standard most TOGAF practitioners use to draw their architecture diagrams. The two frameworks are published by the same organisation — The Open Group — and are explicitly designed to complement each other. COBIT, in Chapter 14, provides the IT governance layer that TOGAF's Phases G and H rely on in regulated environments. Wardley Mapping, covered later, provides the strategic positioning lens that TOGAF's Phase A often needs but does not fully supply.
+ArchiMate, covered in Chapter 8, is the visual notation standard most TOGAF practitioners use to draw their architecture diagrams. The two frameworks are published by the same organisation — The Open Group — and are explicitly designed to complement each other. COBIT, in Chapter 14, provides the IT governance layer that TOGAF’s Phases G and H rely on in regulated environments. Wardley Mapping, covered later, provides the strategic positioning lens that TOGAF’s Phase A often needs but does not fully supply.
 
-In practice most organisations mix. They rarely call it that. They use TOGAF's ADM for structure, ArchiMate for drawing, COBIT for governance, and whatever else serves the problem. That is not a failure of commitment to a single framework. It is what good practice looks like.
+In practice most organisations mix. They rarely call it that. They use TOGAF’s ADM for structure, ArchiMate for drawing, COBIT for governance, and whatever else serves the problem. That is not a failure of commitment to a single framework. It is what good practice looks like.
 
 At Meridian the EA does not choose between TOGAF and the other frameworks. She uses the ADM to structure her thinking about the VMware exit. She uses ArchiMate to draw the architecture diagrams. She uses the COBIT governance model when designing the Architecture Board. She references Wardley Mapping when she needs to explain to the board why VMware is a commodity problem not a strategic differentiator. Different tools for different aspects of the same job.
 
@@ -60,11 +60,11 @@ Chapter 7 shows how to build it.
 
 ## Translator Panel
 
-> **People say:** "We're TOGAF certified" or "we're a TOGAF shop."
+> **People say:** “We’re TOGAF certified” or “we’re a TOGAF shop.”
 >
 > **What that means:** It signals a shared vocabulary and that someone passed the exam — not that the ADM is run in full. Most TOGAF shops borrow the structure selectively, which is the healthy way to use it.
 
-> **Sceptics say:** "TOGAF is too heavy for us."
+> **Sceptics say:** “TOGAF is too heavy for us.”
 >
 > **What that means:** Often true if it is run ceremonially, and false if it is used as a thinking structure. The weight is optional; the sequence of questions the method asks is the part worth keeping.
 
@@ -72,7 +72,7 @@ Chapter 7 shows how to build it.
 
 ## The Key Idea
 
-TOGAF is the profession's dominant method — not a statement of what your architecture should be, but a disciplined way of developing it, anchored by the Architecture Development Method. Its strength is a shared vocabulary and a defensible sequence; its risk is ceremony, because a framework built for large government and defence enterprises turns into pure overhead when every phase is performed regardless of need. The way to get value from TOGAF is to treat it as a structure for thinking rather than a procedure to perform — borrowing its sequence where it improves a decision and leaving the rest. Used that way it remains the most useful common language the field has.
+TOGAF is the profession’s dominant method — not a statement of what your architecture should be, but a disciplined way of developing it, anchored by the Architecture Development Method. Its strength is a shared vocabulary and a defensible sequence; its risk is ceremony, because a framework built for large government and defence enterprises turns into pure overhead when every phase is performed regardless of need. The way to get value from TOGAF is to treat it as a structure for thinking rather than a procedure to perform — borrowing its sequence where it improves a decision and leaving the rest. Used that way it remains the most useful common language the field has.
 
 **Next:** Chapter 7 goes inside the method itself — the ADM, and how to use it without being used by it.
 
@@ -81,5 +81,5 @@ TOGAF is the profession's dominant method — not a statement of what your archi
 ## Further Reading
 
 - **The Open Group — TOGAF Standard, 10th Edition** (opengroup.org): The method itself. Read the overview and the ADM summaries; apply the rest selectively.
-- **Gregor Hohpe — The Software Architect Elevator** (O'Reilly, 2020): The best antidote to ceremonial TOGAF — architecture as decisions and connection rather than process for its own sake.
+- **Gregor Hohpe — The Software Architect Elevator** (O’Reilly, 2020): The best antidote to ceremonial TOGAF — architecture as decisions and connection rather than process for its own sake.
 - **Svyatoslav Kotusev — The Practice of Enterprise Architecture** (SK Publishing, 2018): Research-based and candid about the gap between TOGAF as written and TOGAF as practised.

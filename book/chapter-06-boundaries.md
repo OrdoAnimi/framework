@@ -1,4 +1,4 @@
-# Chapter 6: Boundaries
+# Chapter 6 — Boundaries
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 

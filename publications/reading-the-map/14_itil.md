@@ -1,4 +1,4 @@
-# Chapter 14: ITIL — Running What Architecture Builds
+# Chapter 14 — ITIL: Running What Architecture Builds
 
 *Part 2 · The Frameworks Explained*
 
@@ -16,7 +16,7 @@ This chapter explains what ITIL is, where it came from, what its core concepts m
 
 ## Where ITIL Came From
 
-**ITIL** — the IT Infrastructure Library — was developed by the UK government's Central Computer and Telecommunications Agency in the late 1980s. The problem it was designed to solve was the same problem Zachman was addressing in the same period: organisations had accumulated large, complex technology estates with no consistent way of operating them. Every organisation ran its IT services differently. Quality was inconsistent. Failures were managed reactively. There was no shared vocabulary for describing what good service management looked like.
+**ITIL** — the IT Infrastructure Library — was developed by the UK government’s Central Computer and Telecommunications Agency in the late 1980s. The problem it was designed to solve was the same problem Zachman was addressing in the same period: organisations had accumulated large, complex technology estates with no consistent way of operating them. Every organisation ran its IT services differently. Quality was inconsistent. Failures were managed reactively. There was no shared vocabulary for describing what good service management looked like.
 
 ITIL collected best practices from organisations that were operating IT services well and documented them in a library of guidance. The name stuck even as the framework evolved far beyond its origins as a physical library of books.
 
@@ -34,7 +34,7 @@ A service is something that delivers value to a user without requiring the user 
 
 This framing shifts the unit of accountability. ITIL is not primarily concerned with whether a server is running. It is concerned with whether the service is available to the user who needs it, performing to the level the organisation has committed to, and recoverable within an acceptable timeframe when things go wrong.
 
-*At Meridian, the VMware estate is the infrastructure underneath a set of services. When the VMware licensing crisis threatens the infrastructure layer, the service management question is not "what happens to our VMs?" It is "which services fail, for which users, for how long, and what are the clinical consequences?" ITIL gives Meridian the vocabulary and the processes to answer that question before the failure happens rather than during it.*
+*At Meridian, the VMware estate is the infrastructure underneath a set of services. When the VMware licensing crisis threatens the infrastructure layer, the service management question is not “what happens to our VMs?” It is “which services fail, for which users, for how long, and what are the clinical consequences?” ITIL gives Meridian the vocabulary and the processes to answer that question before the failure happens rather than during it.*
 
 ---
 
@@ -48,7 +48,7 @@ ITIL 4 organises service management thinking around four dimensions that must al
 
 **Partners and suppliers** — the external organisations that contribute to service delivery. For Meridian, this includes the EPR vendors, the network provider, the cloud provider for the shared services arrangement, and any managed service partners.
 
-**Value streams and processes** — how work flows through the organisation to deliver the service. The process dimension is where ITIL's detailed practice guidance lives — incident management, change management, problem management, and the rest.
+**Value streams and processes** — how work flows through the organisation to deliver the service. The process dimension is where ITIL’s detailed practice guidance lives — incident management, change management, problem management, and the rest.
 
 ---
 
@@ -56,7 +56,7 @@ ITIL 4 organises service management thinking around four dimensions that must al
 
 ITIL 4 uses the term **practices** rather than processes, partly to signal that the guidance covers people and tools as well as procedure. There are 34 practices in ITIL 4. Most people in IT encounter a core set of them regularly.
 
-**Incident management** is the practice of restoring normal service operation as quickly as possible when something goes wrong. An incident is an unplanned interruption to a service. The incident management process prioritises, assigns, escalates, and resolves. It does not ask why the incident happened — that is problem management's job.
+**Incident management** is the practice of restoring normal service operation as quickly as possible when something goes wrong. An incident is an unplanned interruption to a service. The incident management process prioritises, assigns, escalates, and resolves. It does not ask why the incident happened — that is problem management’s job.
 
 **Problem management** is the practice of finding and addressing the root causes of incidents. A problem is the underlying cause of one or more incidents. Problem management produces known errors — documented faults with identified workarounds — and drives permanent fixes where they are warranted.
 
@@ -86,7 +86,7 @@ ITIL connects to the EA frameworks at several specific points.
 
 ## What ITIL Does Well and Where Its Limits Are
 
-ITIL does several things exceptionally well. It gives organisations a shared vocabulary for service management that is understood globally. It provides a structured approach to incident, problem, and change management that, applied consistently, significantly reduces the operational chaos that large IT estates generate by default. ITIL 4's shift toward value orientation makes it easier to connect service management practice to business outcomes rather than treating it as an internal discipline disconnected from users.
+ITIL does several things exceptionally well. It gives organisations a shared vocabulary for service management that is understood globally. It provides a structured approach to incident, problem, and change management that, applied consistently, significantly reduces the operational chaos that large IT estates generate by default. ITIL 4’s shift toward value orientation makes it easier to connect service management practice to business outcomes rather than treating it as an internal discipline disconnected from users.
 
 Its limits are real. ITIL can become bureaucratic when applied as a compliance exercise rather than a value-delivery discipline. Change advisory boards that review every change regardless of risk, SLAs that measure what is easy to measure rather than what matters to users — these are ITIL applied as theatre rather than practice.
 
@@ -96,13 +96,13 @@ ITIL also does not tell you what architecture your services should have. It tell
 
 ## Translator Panel
 
-> **ITIL says:** "A service is a means of enabling value co-creation by facilitating outcomes that customers want to achieve, without the customer having to manage specific costs and risks."
+> **ITIL says:** “A service is a means of enabling value co-creation by facilitating outcomes that customers want to achieve, without the customer having to manage specific costs and risks.”
 >
 > **What that means:** A service delivers a result to a user without the user needing to understand the complexity behind it. The clinician gets the patient record without managing the database, the network, or the server. ITIL is the discipline that makes that transparency possible and sustainable.
 
-> **ITIL says:** "The purpose of the incident management practice is to minimise the negative impact of incidents by restoring normal service operation as quickly as possible."
+> **ITIL says:** “The purpose of the incident management practice is to minimise the negative impact of incidents by restoring normal service operation as quickly as possible.”
 >
-> **What that means:** When something breaks, fix it fast. Do not spend time in the middle of an incident finding the root cause — that is problem management's job. Incident management has one goal: restore the service. Everything else comes after.
+> **What that means:** When something breaks, fix it fast. Do not spend time in the middle of an incident finding the root cause — that is problem management’s job. Incident management has one goal: restore the service. Everything else comes after.
 
 ---
 
@@ -119,4 +119,4 @@ ITIL is the discipline that operates what architecture designs. The two are not 
 - **AXELOS — ITIL 4 Foundation** (axelos.com): The official starting point. The Foundation guide covers all the core concepts this chapter introduces. The certification exam is straightforward if you have read this chapter first.
 - **AXELOS — ITIL 4 Managing Professional and Strategic Leader streams**: The post-Foundation tracks for practitioners going deeper. Managing Professional covers the delivery practices. Strategic Leader covers the governance and leadership layer.
 - **Mark Smalley, Dave Wheeldon, and Wynne van Graan — ITIL 4: A Pocket Guide** (Van Haren Publishing): The most concise single-volume reference for ITIL 4. Useful as a lookup when you encounter a practice or term in the field.
-- **The Open Group — TOGAF and ITIL integration guidance** (opengroup.org): Search for "TOGAF ITIL integration." Addresses the practical connection points between EA governance and service management that this chapter describes.
+- **The Open Group — TOGAF and ITIL integration guidance** (opengroup.org): Search for “TOGAF ITIL integration.” Addresses the practical connection points between EA governance and service management that this chapter describes.

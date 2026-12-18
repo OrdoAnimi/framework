@@ -1,4 +1,4 @@
-# Chapter 44: The Stakeholder Problem
+# Chapter 44 — The Stakeholder Problem
 
 *Where Architecture Truly Creates Value · P A Myint · OrdoAnimi*
 
